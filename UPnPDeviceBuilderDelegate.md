@@ -1,0 +1,13 @@
+# UPnPDeviceBuilderDelegate
+
+``` swift
+public protocol UPnPDeviceBuilderDelegate 
+```
+
+## Requirements
+
+### onDeviceBuild(url:​device:​)
+
+``` swift
+func onDeviceBuild(url: URL?, device: UPnPDevice?)
+```

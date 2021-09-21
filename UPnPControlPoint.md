@@ -1,0 +1,191 @@
+# UPnPControlPoint
+
+``` swift
+public class UPnPControlPoint : UPnPDeviceBuilderDelegate 
+```
+
+## Inheritance
+
+[`UPnPDeviceBuilderDelegate`](./UPnPDeviceBuilderDelegate)
+
+## Initializers
+
+### `init(port:eventPropertyLisetner:)`
+
+``` swift
+public init(port: Int, eventPropertyLisetner: ((String, UPnPEventProperties) -> Void)? = nil) 
+```
+
+## Properties
+
+### `port`
+
+``` swift
+public var port: Int
+```
+
+### `httpServer`
+
+``` swift
+public var httpServer : HttpServer?
+```
+
+### `ssdpReceiver`
+
+``` swift
+public var ssdpReceiver : SSDPReceiver?
+```
+
+### `devices`
+
+``` swift
+public var devices 
+```
+
+### `delegate`
+
+``` swift
+public var delegate: UPnPControlPointDelegate?
+```
+
+### `eventSubscribers`
+
+``` swift
+public var eventSubscribers 
+```
+
+### `eventPropertyLisetner`
+
+``` swift
+public var eventPropertyLisetner: ((String, UPnPEventProperties) -> Void)?
+```
+
+## Methods
+
+### `getEventSubscriber(sid:)`
+
+Get Event Subscriber with sid (subscription id)
+
+``` swift
+public func getEventSubscriber(sid: String) -> UPnPEventSubscriber? 
+```
+
+### `run()`
+
+Start UPnP Control Point
+
+``` swift
+public func run() 
+```
+
+### `getDevice(udn:)`
+
+Get device with UDN
+
+``` swift
+public func getDevice(udn: String) -> UPnPDevice? 
+```
+
+### `startHttpServer()`
+
+Start HTTP Server
+
+``` swift
+public func startHttpServer() 
+```
+
+### `startSsdpReceiver()`
+
+Start SSDP Receiver
+
+``` swift
+public func startSsdpReceiver() 
+```
+
+### `finish()`
+
+Stop UPnP Control Point
+
+``` swift
+public func finish() 
+```
+
+### `sendMsearch(st:mx:)`
+
+Send M-SEARCH with ST (Service Type) and MX (Max)
+
+``` swift
+public func sendMsearch(st: String, mx: Int) 
+```
+
+### `onSSDPHeader(address:ssdpHeader:)`
+
+On SSDP Header is received
+
+``` swift
+@discardableResult public func onSSDPHeader(address: (String, Int32)?, ssdpHeader: SSDPHeader) -> [SSDPHeader]? 
+```
+
+### `onDeviceBuild(url:device:)`
+
+On Device Build with URL and Device
+
+``` swift
+public func onDeviceBuild(url: URL?, device: UPnPDevice?) 
+```
+
+### `onDeviceAdded(handler:)`
+
+On Device Added
+
+``` swift
+public func onDeviceAdded(handler: ((UPnPDevice) -> Void)?) 
+```
+
+### `onDeviceRemoved(handler:)`
+
+On Device Removed
+
+``` swift
+public func onDeviceRemoved(handler: ((UPnPDevice) -> Void)?) 
+```
+
+### `addDevice(device:)`
+
+Add device with Device
+
+``` swift
+public func addDevice(device: UPnPDevice) 
+```
+
+### `removeDevice(udn:)`
+
+Remove Device with UDN
+
+``` swift
+public func removeDevice(udn: String) 
+```
+
+### `invoke(service:action:properties:completeHandler:)`
+
+Invoke with Service and action, properties, completeHandler (Optional)
+
+``` swift
+public func invoke(service: UPnPService, action: String, properties: OrderedProperties, completeHandler: ((UPnPSoapResponse?) -> Void)?) 
+```
+
+### `onEventProperty(listener:)`
+
+On Event Property with listener (Optional)
+
+``` swift
+public func onEventProperty(listener: ((String, UPnPEventProperties) -> Void)?) 
+```
+
+### `subscribe(service:completeListener:)`
+
+Subscribe with service and completeListener (Optional)
+
+``` swift
+@discardableResult public func subscribe(service: UPnPService, completeListener: ((UPnPEventSubscription) -> Void)? = nil) -> UPnPEventSubscriber? 
+```
