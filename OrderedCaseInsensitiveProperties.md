@@ -1,5 +1,7 @@
 # OrderedCaseInsensitiveProperties
 
+Ordered Case-Insensitive Properties
+
 ``` swift
 public class OrderedCaseInsensitiveProperties 
 ```

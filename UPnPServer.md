@@ -6,10 +6,10 @@ public class UPnPServer
 
 ## Initializers
 
-### `init(port:)`
+### `init(httpServerBindPort:)`
 
 ``` swift
-public init(port: Int) 
+public init(httpServerBindPort: Int) 
 ```
 
 ## Properties

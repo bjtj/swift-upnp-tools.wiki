@@ -10,10 +10,10 @@ public class UPnPControlPoint : UPnPDeviceBuilderDelegate
 
 ## Initializers
 
-### `init(port:eventPropertyLisetner:)`
+### `init(httpServerBindPort:eventPropertyLisetner:)`
 
 ``` swift
-public init(port: Int, eventPropertyLisetner: ((String, UPnPEventProperties) -> Void)? = nil) 
+public init(httpServerBindPort: Int, eventPropertyLisetner: ((String, UPnPEventProperties) -> Void)? = nil) 
 ```
 
 ## Properties
@@ -166,12 +166,20 @@ Remove Device with UDN
 public func removeDevice(udn: String) 
 ```
 
-### `invoke(service:action:properties:completeHandler:)`
+### `invoke(service:actionRequest:completeHandler:)`
+
+Invoek with Service and actionRequest
+
+``` swift
+public func invoke(service: UPnPService, actionRequest: UPnPActionRequest, completeHandler: ((UPnPSoapResponse?) -> Void)?) 
+```
+
+### `invoke(service:actionName:fields:completeHandler:)`
 
 Invoke with Service and action, properties, completeHandler (Optional)
 
 ``` swift
-public func invoke(service: UPnPService, action: String, properties: OrderedProperties, completeHandler: ((UPnPSoapResponse?) -> Void)?) 
+public func invoke(service: UPnPService, actionName: String, fields: OrderedProperties, completeHandler: ((UPnPSoapResponse?) -> Void)?) 
 ```
 
 ### `onEventProperty(listener:)`

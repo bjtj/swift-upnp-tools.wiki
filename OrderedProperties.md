@@ -1,5 +1,7 @@
 # OrderedProperties
 
+Ordered Properties
+
 ``` swift
 public class OrderedProperties 
 ```
