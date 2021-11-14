@@ -1,5 +1,7 @@
 # NTS
 
+NTS (Notification Types)
+
 ``` swift
 public enum NTS: String 
 ```

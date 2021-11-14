@@ -1,5 +1,7 @@
 # UPnPStateVariable
 
+UPnP State Variable (Model)
+
 ``` swift
 public class UPnPStateVariable : UPnPModel 
 ```
@@ -12,11 +14,15 @@ public class UPnPStateVariable : UPnPModel
 
 ### `name`
 
+name
+
 ``` swift
 public var name: String? 
 ```
 
 ### `dataType`
+
+data type
 
 ``` swift
 public var dataType: String? 
@@ -31,6 +37,8 @@ public var description: String
 ## Methods
 
 ### `read(xmlElement:)`
+
+read from xml element
 
 ``` swift
 public static func read(xmlElement: XmlElement) -> UPnPStateVariable 

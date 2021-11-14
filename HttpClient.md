@@ -1,5 +1,7 @@
 # HttpClient
 
+Simple Http Client
+
 ``` swift
 public class HttpClient 
 ```
@@ -39,6 +41,8 @@ public init(url: URL, method: String?, data: Data?, fields: [KeyValuePair]?, del
 ## Methods
 
 ### `start()`
+
+Start request
 
 ``` swift
 public func start() 

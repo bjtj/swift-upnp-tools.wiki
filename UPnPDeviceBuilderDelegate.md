@@ -1,5 +1,7 @@
 # UPnPDeviceBuilderDelegate
 
+UPnP Device Builder Delegate
+
 ``` swift
 public protocol UPnPDeviceBuilderDelegate 
 ```

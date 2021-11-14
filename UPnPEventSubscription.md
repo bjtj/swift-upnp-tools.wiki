@@ -1,5 +1,7 @@
 # UPnPEventSubscription
 
+UPnP Event Subscription Model
+
 ``` swift
 public class UPnPEventSubscription : TimeBase
 ```
@@ -20,17 +22,23 @@ public init(service: UPnPService?, sid: String, callbackUrls: [URL] = [], timeou
 
 ### `sid`
 
+SID (Subscription ID)
+
 ``` swift
 public var sid: String
 ```
 
 ### `callbackUrls`
 
+Callback URLs
+
 ``` swift
 public var callbackUrls 
 ```
 
 ### `service`
+
+UPnP Service
 
 ``` swift
 public var service: UPnPService?

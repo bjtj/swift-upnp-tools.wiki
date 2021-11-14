@@ -1,5 +1,7 @@
 # UPnPServer
 
+UPnP Server Implementation
+
 ``` swift
 public class UPnPServer 
 ```
@@ -16,11 +18,15 @@ public init(httpServerBindPort: Int)
 
 ### `port`
 
+http server bind port
+
 ``` swift
 public var port: Int
 ```
 
 ### `httpServer`
+
+http server
 
 ``` swift
 public var httpServer: HttpServer?
@@ -28,17 +34,23 @@ public var httpServer: HttpServer?
 
 ### `ssdpReceiver`
 
+ssdp receiver
+
 ``` swift
 public var ssdpReceiver: SSDPReceiver?
 ```
 
 ### `devices`
 
+upnp devices
+
 ``` swift
 public var devices 
 ```
 
 ### `subscriptions`
+
+subscriptions
 
 ``` swift
 public var subscriptions 

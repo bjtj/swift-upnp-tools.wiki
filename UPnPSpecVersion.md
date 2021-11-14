@@ -1,5 +1,7 @@
 # UPnPSpecVersion
 
+UPnP Spec Version
+
 ``` swift
 public class UPnPSpecVersion : UPnPModel 
 ```
@@ -20,11 +22,15 @@ public init(major: Int = 1, minor: Int = 0)
 
 ### `major`
 
+major
+
 ``` swift
 public var major: String? 
 ```
 
 ### `minor`
+
+minor
 
 ``` swift
 public var minor: String? 
@@ -39,6 +45,8 @@ public var description: String
 ## Methods
 
 ### `read(xmlElement:)`
+
+read from xml element
 
 ``` swift
 public static func read(xmlElement: XmlElement) -> UPnPSpecVersion? 

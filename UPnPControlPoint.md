@@ -1,5 +1,7 @@
 # UPnPControlPoint
 
+UPnP Control Point Implementation
+
 ``` swift
 public class UPnPControlPoint : UPnPDeviceBuilderDelegate 
 ```
@@ -20,11 +22,15 @@ public init(httpServerBindPort: Int, eventPropertyLisetner: ((String, UPnPEventP
 
 ### `port`
 
+http server bind port
+
 ``` swift
 public var port: Int
 ```
 
 ### `httpServer`
+
+http server
 
 ``` swift
 public var httpServer : HttpServer?
@@ -32,11 +38,15 @@ public var httpServer : HttpServer?
 
 ### `ssdpReceiver`
 
+ssdp receiver
+
 ``` swift
 public var ssdpReceiver : SSDPReceiver?
 ```
 
 ### `devices`
+
+devices
 
 ``` swift
 public var devices 
@@ -44,17 +54,23 @@ public var devices
 
 ### `delegate`
 
+delegate
+
 ``` swift
 public var delegate: UPnPControlPointDelegate?
 ```
 
 ### `eventSubscribers`
 
+event subscribers
+
 ``` swift
 public var eventSubscribers 
 ```
 
 ### `eventPropertyLisetner`
+
+event property listener
 
 ``` swift
 public var eventPropertyLisetner: ((String, UPnPEventProperties) -> Void)?

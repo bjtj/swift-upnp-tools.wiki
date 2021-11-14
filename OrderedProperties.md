@@ -10,6 +10,8 @@ public class OrderedProperties
 
 ### `fields`
 
+fields
+
 ``` swift
 public var fields 
 ```

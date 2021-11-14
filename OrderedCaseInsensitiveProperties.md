@@ -10,6 +10,8 @@ public class OrderedCaseInsensitiveProperties
 
 ### `fields`
 
+fields
+
 ``` swift
 public var fields: [KeyValuePair] = []
 ```

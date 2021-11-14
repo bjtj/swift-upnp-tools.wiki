@@ -1,5 +1,7 @@
 # SSDP
 
+SSDP implmentation
+
 ``` swift
 public class SSDP 
 ```
@@ -22,11 +24,15 @@ public static var MCAST_PORT = 1900
 
 ### `sendMsearch(st:mx:handler:)`
 
+Send m-search
+
 ``` swift
 public static func sendMsearch(st: String, mx: Int, handler: (((String, Int32)?, SSDPHeader?) -> Void)? = nil) 
 ```
 
 ### `notify(properties:)`
+
+Notify
 
 ``` swift
 public static func notify(properties: OrderedProperties) 

@@ -18,11 +18,15 @@ public init (key: String, value: String)
 
 ### `key`
 
+key
+
 ``` swift
 public var key: String
 ```
 
 ### `value`
+
+value
 
 ``` swift
 public var value: String

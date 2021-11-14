@@ -1,5 +1,7 @@
 # UPnPDeviceBuilder
 
+UPnP Device Builder
+
 ``` swift
 public class UPnPDeviceBuilder 
 ```
@@ -16,6 +18,8 @@ public init(delegate: UPnPDeviceBuilderDelegate?)
 
 ### `delegate`
 
+delegate
+
 ``` swift
 public var delegate: UPnPDeviceBuilderDelegate?
 ```
@@ -23,6 +27,8 @@ public var delegate: UPnPDeviceBuilderDelegate?
 ## Methods
 
 ### `build(url:)`
+
+build from url
 
 ``` swift
 public func build(url: URL) 

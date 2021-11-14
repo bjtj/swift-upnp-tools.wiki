@@ -1,5 +1,7 @@
 # UPnPActionArgument
 
+UPnP Action Argument (Model)
+
 ``` swift
 public class UPnPActionArgument : UPnPModel 
 ```
@@ -12,11 +14,15 @@ public class UPnPActionArgument : UPnPModel
 
 ### `name`
 
+name
+
 ``` swift
 public var name: String? 
 ```
 
 ### `relatedStateVariable`
+
+related state variable
 
 ``` swift
 public var relatedStateVariable: String? 
@@ -31,6 +37,8 @@ public var description: String
 ## Methods
 
 ### `read(xmlElement:)`
+
+read from xml element
 
 ``` swift
 public static func read(xmlElement: XmlElement) -> UPnPActionArgument 

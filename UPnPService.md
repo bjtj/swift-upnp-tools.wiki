@@ -1,5 +1,7 @@
 # UPnPService
 
+UPnP Service (Model)
+
 ``` swift
 public class UPnPService : UPnPModel 
 ```
@@ -12,11 +14,15 @@ public class UPnPService : UPnPModel
 
 ### `device`
 
+UPnP Device
+
 ``` swift
 public var device: UPnPDevice?
 ```
 
 ### `scpd`
+
+UPnP Scpd
 
 ``` swift
 public var scpd: UPnPScpd?
@@ -24,11 +30,15 @@ public var scpd: UPnPScpd?
 
 ### `serviceId`
 
+service id
+
 ``` swift
 public var serviceId: String? 
 ```
 
 ### `serviceType`
+
+service type
 
 ``` swift
 public var serviceType: String? 
@@ -36,11 +46,15 @@ public var serviceType: String?
 
 ### `scpdUrl`
 
+scpd url (raw)
+
 ``` swift
 public var scpdUrl: String? 
 ```
 
 ### `scpdUrlFull`
+
+scpd url (full url)
 
 ``` swift
 public var scpdUrlFull: URL? 
@@ -48,11 +62,15 @@ public var scpdUrlFull: URL?
 
 ### `controlUrl`
 
+control url (raw)
+
 ``` swift
 public var controlUrl: String? 
 ```
 
 ### `controlUrlFull`
+
+control ful (full url)
 
 ``` swift
 public var controlUrlFull: URL? 
@@ -60,11 +78,15 @@ public var controlUrlFull: URL?
 
 ### `eventSubUrl`
 
+event sub url (raw)
+
 ``` swift
 public var eventSubUrl: String? 
 ```
 
 ### `eventSubUrlFull`
+
+event sub url (full url)
 
 ``` swift
 public var eventSubUrlFull: URL? 
@@ -78,6 +100,8 @@ public var description: String
 
 ### `usn`
 
+usn
+
 ``` swift
 public var usn: UPnPUsn? 
 ```
@@ -86,11 +110,15 @@ public var usn: UPnPUsn?
 
 ### `fullUrl(relativeUrl:)`
 
+get full url (base url + relative url)
+
 ``` swift
 public func fullUrl(relativeUrl: String) -> URL? 
 ```
 
 ### `read(xmlElement:)`
+
+read from xml element
 
 ``` swift
 public static func read(xmlElement: XmlElement) -> UPnPService 

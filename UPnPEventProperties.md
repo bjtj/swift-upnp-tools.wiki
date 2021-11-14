@@ -1,5 +1,7 @@
 # UPnPEventProperties
 
+UPnP Event Properties
+
 ``` swift
 public class UPnPEventProperties: OrderedProperties 
 ```
@@ -26,6 +28,8 @@ public init(fromDict dict: [String:String])
 
 ### `xmlDocument`
 
+get xml document
+
 ``` swift
 public var xmlDocument: String 
 ```
@@ -39,6 +43,8 @@ public var description: String
 ## Methods
 
 ### `read(xmlString:)`
+
+read from xml string
 
 ``` swift
 public static func read(xmlString: String) -> UPnPEventProperties? 

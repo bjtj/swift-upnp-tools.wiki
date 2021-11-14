@@ -1,5 +1,7 @@
 # UPnPAction
 
+UPnP Action (Model)
+
 ``` swift
 public class UPnPAction : UPnPModel 
 ```
@@ -12,11 +14,15 @@ public class UPnPAction : UPnPModel
 
 ### `arguments`
 
+arguments
+
 ``` swift
 public var arguments 
 ```
 
 ### `name`
+
+name
 
 ``` swift
 public var name: String? 
@@ -30,6 +36,8 @@ public var description: String
 
 ### `argumentListXml`
 
+get argument list in xml format
+
 ``` swift
 public var argumentListXml: String 
 ```
@@ -38,11 +46,15 @@ public var argumentListXml: String
 
 ### `getArgument(name:)`
 
+get argument with name
+
 ``` swift
 public func getArgument(name: String) -> UPnPActionArgument? 
 ```
 
 ### `read(xmlElement:)`
+
+read from xml element
 
 ``` swift
 public static func read(xmlElement: XmlElement) -> UPnPAction 

@@ -1,5 +1,7 @@
 # SSDPReceiver
 
+SSDP Receiver
+
 ``` swift
 public class SSDPReceiver 
 ```
@@ -16,6 +18,8 @@ public init(handler: SSDPHeaderHandler? = nil)
 
 ### `handler`
 
+SSDP header handler
+
 ``` swift
 public var handler: SSDPHeaderHandler?
 ```
@@ -24,11 +28,15 @@ public var handler: SSDPHeaderHandler?
 
 ### `run()`
 
+Run server
+
 ``` swift
 public func run() throws 
 ```
 
 ### `finish()`
+
+Set finishing flag
 
 ``` swift
 public func finish() 

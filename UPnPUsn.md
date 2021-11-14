@@ -1,5 +1,7 @@
 # UPnPUsn
 
+UPnP Usn
+
 ``` swift
 public class UPnPUsn 
 ```
@@ -16,11 +18,15 @@ public init(uuid: String = "", type: String = "")
 
 ### `uuid`
 
+uuid
+
 ``` swift
 public var uuid: String
 ```
 
 ### `type`
+
+type
 
 ``` swift
 public var type: String
@@ -35,6 +41,8 @@ public var description: String
 ## Methods
 
 ### `read(text:)`
+
+read from string
 
 ``` swift
 public static func read(text: String) -> UPnPUsn 

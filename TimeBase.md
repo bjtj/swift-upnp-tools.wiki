@@ -1,5 +1,7 @@
 # TimeBase
 
+Time Base Helper
+
 ``` swift
 public class TimeBase 
 ```
@@ -28,11 +30,15 @@ public var timeout: UInt64
 
 ### `duration`
 
+Duration
+
 ``` swift
 public var duration: UInt64 
 ```
 
 ### `isExpired`
+
+Test if it is expired
 
 ``` swift
 public var isExpired: Bool 
@@ -41,6 +47,8 @@ public var isExpired: Bool
 ## Methods
 
 ### `renewTimeout()`
+
+Renew timeout
 
 ``` swift
 public func renewTimeout() 

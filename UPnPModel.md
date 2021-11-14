@@ -1,5 +1,7 @@
 # UPnPModel
 
+UPnP Model (Base class)
+
 ``` swift
 public class UPnPModel : OrderedProperties 
 ```

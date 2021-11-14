@@ -1,5 +1,7 @@
 # UPnPActionRequest
 
+UPnP Actio Request
+
 ``` swift
 public class UPnPActionRequest 
 ```
@@ -16,11 +18,15 @@ public init(actionName: String, fields: OrderedProperties)
 
 ### `actionName`
 
+action name
+
 ``` swift
 public var actionName: String
 ```
 
 ### `fields`
+
+fields
 
 ``` swift
 public var fields: OrderedProperties

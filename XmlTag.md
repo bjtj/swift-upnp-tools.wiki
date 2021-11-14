@@ -1,5 +1,7 @@
 # XmlTag
 
+Xml Tag Helper
+
 ``` swift
 public class XmlTag 
 ```
@@ -22,11 +24,15 @@ public init(namespace: String? = nil, name: String? = nil, ext: String? = nil, t
 
 ### `namespace`
 
+namespace
+
 ``` swift
 public var namespace: String?
 ```
 
 ### `name`
+
+name
 
 ``` swift
 public var name: String?
@@ -34,11 +40,15 @@ public var name: String?
 
 ### `ext`
 
+ext
+
 ``` swift
 public var ext: String?
 ```
 
 ### `content`
+
+content
 
 ``` swift
 public var content: String
