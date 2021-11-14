@@ -6,6 +6,14 @@ Ordered Properties
 public class OrderedProperties 
 ```
 
+## Initializers
+
+### `init()`
+
+``` swift
+public init() 
+```
+
 ## Properties
 
 ### `fields`

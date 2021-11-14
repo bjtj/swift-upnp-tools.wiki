@@ -6,6 +6,14 @@ Ordered Case-Insensitive Properties
 public class OrderedCaseInsensitiveProperties 
 ```
 
+## Initializers
+
+### `init()`
+
+``` swift
+public init() 
+```
+
 ## Properties
 
 ### `fields`
