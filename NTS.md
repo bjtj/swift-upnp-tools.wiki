@@ -1,10 +1,12 @@
 # NTS
 
-NTS (Notification Types)
+NTS.swift
 
 ``` swift
 public enum NTS: String 
 ```
+
+NTS (Notification Types)
 
 ## Inheritance
 

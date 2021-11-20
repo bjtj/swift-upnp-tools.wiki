@@ -12,6 +12,7 @@
   - [TimeBase](./TimeBase)
   - [UPnPAction](./UPnPAction)
   - [UPnPActionArgument](./UPnPActionArgument)
+  - [UPnPActionArgumentDirection](./UPnPActionArgumentDirection)
   - [UPnPActionInvoke](./UPnPActionInvoke)
   - [UPnPActionRequest](./UPnPActionRequest)
   - [UPnPControlPoint](./UPnPControlPoint)

@@ -20,6 +20,14 @@ name
 public var name: String? 
 ```
 
+### `direction`
+
+direction
+
+``` swift
+public var direction: UPnPActionArgumentDirection? 
+```
+
 ### `relatedStateVariable`
 
 related state variable
