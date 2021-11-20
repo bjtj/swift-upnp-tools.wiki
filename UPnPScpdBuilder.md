@@ -8,10 +8,10 @@ public class UPnPScpdBuilder
 
 ## Initializers
 
-### `init(service:)`
+### `init(service:scpdHandler:)`
 
 ``` swift
-public init(service: UPnPService) 
+public init(service: UPnPService, scpdHandler: ((UPnPService, UPnPScpd) -> Void)?) 
 ```
 
 ## Properties
@@ -22,6 +22,14 @@ UPnP Service
 
 ``` swift
 public var service: UPnPService
+```
+
+### `scpdHandler`
+
+Scpd Handler
+
+``` swift
+public var scpdHandler: ((UPnPService, UPnPScpd) -> Void)?
 ```
 
 ## Methods

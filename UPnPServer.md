@@ -82,6 +82,14 @@ Unregister Device
 public func unregisterDevice(device: UPnPDevice) 
 ```
 
+### `getDevice(udn:)`
+
+Get Device with udn
+
+``` swift
+public func getDevice(udn: String) -> UPnPDevice? 
+```
+
 ### `activate(udn:)`
 
 Activate device with UDN
@@ -106,11 +114,15 @@ public func deactivate(udn: String)
 
 ### `deactivate(device:)`
 
+Deactivate device with device
+
 ``` swift
 public class func deactivate(device: UPnPDevice) 
 ```
 
 ### `notifyByebye(usn:)`
+
+Notify Byebye
 
 ``` swift
 public class func notifyByebye(usn: UPnPUsn) 

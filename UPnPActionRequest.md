@@ -11,7 +11,7 @@ public class UPnPActionRequest
 ### `init(actionName:fields:)`
 
 ``` swift
-public init(actionName: String, fields: OrderedProperties) 
+public init(actionName: String, fields: OrderedProperties?) 
 ```
 
 ## Properties

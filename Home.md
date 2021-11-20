@@ -72,7 +72,8 @@
 
 # Global Typealiases
 
-  - [HttpClientDelegate](./HttpClientDelegate)
+  - [HttpClientDelegate](./HttpClientDelegate):
+    Http Client Delegate
   - [SSDPHeaderHandler](./SSDPHeaderHandler):
     Handler Type
   - [OnEventSubscription](./OnEventSubscription):

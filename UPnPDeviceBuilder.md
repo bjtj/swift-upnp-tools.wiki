@@ -8,10 +8,10 @@ public class UPnPDeviceBuilder
 
 ## Initializers
 
-### `init(delegate:)`
+### `init(delegate:scpdHandler:)`
 
 ``` swift
-public init(delegate: UPnPDeviceBuilderDelegate?) 
+public init(delegate: UPnPDeviceBuilderDelegate?, scpdHandler: ((UPnPService, UPnPScpd) -> Void)?) 
 ```
 
 ## Properties
@@ -22,6 +22,12 @@ delegate
 
 ``` swift
 public var delegate: UPnPDeviceBuilderDelegate?
+```
+
+### `scpdHandler`
+
+``` swift
+public var scpdHandler: ((UPnPService, UPnPScpd) -> Void)?
 ```
 
 ## Methods

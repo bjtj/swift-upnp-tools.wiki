@@ -152,7 +152,7 @@ public func onDeviceBuild(url: URL?, device: UPnPDevice?)
 
 ### `onDeviceAdded(handler:)`
 
-On Device Added
+Add Handler:​ On Device Added
 
 ``` swift
 public func onDeviceAdded(handler: ((UPnPDevice) -> Void)?) 
@@ -160,7 +160,7 @@ public func onDeviceAdded(handler: ((UPnPDevice) -> Void)?)
 
 ### `onDeviceRemoved(handler:)`
 
-On Device Removed
+Add Handler:​ On Device Removed
 
 ``` swift
 public func onDeviceRemoved(handler: ((UPnPDevice) -> Void)?) 
