@@ -49,5 +49,5 @@ public var description: String
 read from xml element
 
 ``` swift
-public static func read(xmlElement: XmlElement) -> UPnPActionArgument 
+public static func read(xmlElement: XmlElement) -> UPnPActionArgument? 
 ```

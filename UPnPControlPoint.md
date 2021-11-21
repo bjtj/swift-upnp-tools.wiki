@@ -91,7 +91,7 @@ public func getEventSubscriber(sid: String) -> UPnPEventSubscriber?
 Start UPnP Control Point
 
 ``` swift
-public func run() 
+public func run() throws 
 ```
 
 ### `getDevice(udn:)`
@@ -150,6 +150,14 @@ On Device Build with URL and Device
 public func onDeviceBuild(url: URL?, device: UPnPDevice?) 
 ```
 
+### `onDeviceBuildError(error:)`
+
+On Device Build Error
+
+``` swift
+public func onDeviceBuildError(error: String?) 
+```
+
 ### `onDeviceAdded(handler:)`
 
 Add Handler:​ On Device Added
@@ -187,7 +195,7 @@ public func removeDevice(udn: String)
 Invoek with Service and actionRequest
 
 ``` swift
-public func invoke(service: UPnPService, actionRequest: UPnPActionRequest, completeHandler: ((UPnPSoapResponse?) -> Void)?) 
+public func invoke(service: UPnPService, actionRequest: UPnPActionRequest, completeHandler: (UPnPActionInvokeDelegate)?) 
 ```
 
 ### `invoke(service:actionName:fields:completeHandler:)`
@@ -195,7 +203,7 @@ public func invoke(service: UPnPService, actionRequest: UPnPActionRequest, compl
 Invoke with Service and action, properties, completeHandler (Optional)
 
 ``` swift
-public func invoke(service: UPnPService, actionName: String, fields: OrderedProperties, completeHandler: ((UPnPSoapResponse?) -> Void)?) 
+public func invoke(service: UPnPService, actionName: String, fields: OrderedProperties, completeHandler: (UPnPActionInvokeDelegate)?) 
 ```
 
 ### `onEventProperty(listener:)`

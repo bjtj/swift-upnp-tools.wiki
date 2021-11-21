@@ -64,6 +64,8 @@
     NTS.swift
   - [UPnPActionArgumentDirection](./UPnPActionArgumentDirection):
     UPnP Action Argument Direction
+  - [UPnPError](./UPnPError)
+  - [UPnPServiceBuildStatus](./UPnPServiceBuildStatus)
 
 # Protocols
 
@@ -78,8 +80,11 @@
     Http Client Delegate
   - [SSDPHeaderHandler](./SSDPHeaderHandler):
     Handler Type
+  - [UPnPActionInvokeDelegate](./UPnPActionInvokeDelegate)
   - [OnEventSubscription](./OnEventSubscription):
     On Event Subscription Type
+  - [UPnPScpdBuilderDelegate](./UPnPScpdBuilderDelegate):
+    UPnP Scpd Builder Delegate
 
 # Global Functions
 

@@ -13,3 +13,9 @@ public protocol UPnPDeviceBuilderDelegate
 ``` swift
 func onDeviceBuild(url: URL?, device: UPnPDevice?)
 ```
+
+### onDeviceBuildError(error:​)
+
+``` swift
+func onDeviceBuildError(error: String?)
+```

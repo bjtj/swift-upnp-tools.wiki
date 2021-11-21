@@ -11,7 +11,7 @@ public class UPnPActionInvoke
 ### `init(url:soapRequest:completeHandler:)`
 
 ``` swift
-public init(url: URL, soapRequest: UPnPSoapRequest, completeHandler: ((UPnPSoapResponse?) -> Void)?) 
+public init(url: URL, soapRequest: UPnPSoapRequest, completeHandler: (UPnPActionInvokeDelegate)?) 
 ```
 
 ## Properties
@@ -37,7 +37,7 @@ public var soapRequest: UPnPSoapRequest
 complete handler
 
 ``` swift
-public var completeHandler: ((UPnPSoapResponse?) -> Void)?
+public var completeHandler: (UPnPActionInvokeDelegate)?
 ```
 
 ## Methods

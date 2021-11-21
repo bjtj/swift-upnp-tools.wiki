@@ -52,10 +52,16 @@ get argument with name
 public func getArgument(name: String) -> UPnPActionArgument? 
 ```
 
+### `read(xmlString:)`
+
+``` swift
+public static func read(xmlString: String) -> UPnPAction? 
+```
+
 ### `read(xmlElement:)`
 
 read from xml element
 
 ``` swift
-public static func read(xmlElement: XmlElement) -> UPnPAction 
+public static func read(xmlElement: XmlElement) -> UPnPAction? 
 ```

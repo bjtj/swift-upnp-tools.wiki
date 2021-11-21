@@ -18,6 +18,7 @@
   - [UPnPControlPoint](./UPnPControlPoint)
   - [UPnPDevice](./UPnPDevice)
   - [UPnPDeviceBuilder](./UPnPDeviceBuilder)
+  - [UPnPError](./UPnPError)
   - [UPnPEventProperties](./UPnPEventProperties)
   - [UPnPEventSubscriber](./UPnPEventSubscriber)
   - [UPnPEventSubscription](./UPnPEventSubscription)
@@ -26,6 +27,7 @@
   - [UPnPScpdBuilder](./UPnPScpdBuilder)
   - [UPnPServer](./UPnPServer)
   - [UPnPService](./UPnPService)
+  - [UPnPServiceBuildStatus](./UPnPServiceBuildStatus)
   - [UPnPSoapRequest](./UPnPSoapRequest)
   - [UPnPSoapResponse](./UPnPSoapResponse)
   - [UPnPSpecVersion](./UPnPSpecVersion)
@@ -50,6 +52,8 @@
   - [HttpClientDelegate](./HttpClientDelegate)
   - [OnEventSubscription](./OnEventSubscription)
   - [SSDPHeaderHandler](./SSDPHeaderHandler)
+  - [UPnPActionInvokeDelegate](./UPnPActionInvokeDelegate)
+  - [UPnPScpdBuilderDelegate](./UPnPScpdBuilderDelegate)
 
 </details>
 

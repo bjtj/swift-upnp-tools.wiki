@@ -10,6 +10,14 @@ public class UPnPService : UPnPModel
 
 [`UPnPModel`](./UPnPModel)
 
+## Initializers
+
+### `init()`
+
+``` swift
+public override init() 
+```
+
 ## Properties
 
 ### `device`
@@ -26,6 +34,22 @@ UPnP Scpd
 
 ``` swift
 public var scpd: UPnPScpd?
+```
+
+### `buildStatus`
+
+build status
+
+``` swift
+public var buildStatus: UPnPServiceBuildStatus
+```
+
+### `errorString`
+
+error string
+
+``` swift
+public var errorString: String?
 ```
 
 ### `serviceId`
