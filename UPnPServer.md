@@ -3,8 +3,12 @@
 UPnP Server Implementation
 
 ``` swift
-public class UPnPServer 
+public class UPnPServer : HttpRequestHandlerDelegate 
 ```
+
+## Inheritance
+
+`HttpRequestHandlerDelegate`
 
 ## Initializers
 
@@ -166,6 +170,18 @@ Start HTTP Server
 
 ``` swift
 public func startHttpServer() 
+```
+
+### `onHeaderCompleted(header:request:response:)`
+
+``` swift
+public func onHeaderCompleted(header: HttpHeader, request: HttpRequest, response: HttpResponse) throws 
+```
+
+### `onBodyCompleted(body:request:response:)`
+
+``` swift
+public func onBodyCompleted(body: Data?, request: HttpRequest, response: HttpResponse) throws 
 ```
 
 ### `startSsdpReceiver()`
