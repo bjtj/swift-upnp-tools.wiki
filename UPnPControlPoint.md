@@ -12,13 +12,21 @@ public class UPnPControlPoint : UPnPDeviceBuilderDelegate
 
 ## Initializers
 
-### `init(httpServerBindPort:eventPropertyLisetner:)`
+### `init(httpServerBindHostname:httpServerBindPort:eventPropertyLisetner:)`
 
 ``` swift
-public init(httpServerBindPort: Int, eventPropertyLisetner: ((String, UPnPEventProperties) -> Void)? = nil) 
+public init(httpServerBindHostname: String? = nil, httpServerBindPort: Int = 0, eventPropertyLisetner: ((String, UPnPEventProperties) -> Void)? = nil) 
 ```
 
 ## Properties
+
+### `hostname`
+
+http server bind hostname
+
+``` swift
+public var hostname: String?
+```
 
 ### `port`
 

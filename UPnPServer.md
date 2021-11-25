@@ -12,13 +12,21 @@ public class UPnPServer : HttpRequestHandlerDelegate
 
 ## Initializers
 
-### `init(httpServerBindPort:)`
+### `init(httpServerBindHostname:httpServerBindPort:)`
 
 ``` swift
-public init(httpServerBindPort: Int) 
+public init(httpServerBindHostname: String? = nil, httpServerBindPort: Int = 0) 
 ```
 
 ## Properties
+
+### `hostname`
+
+http server hostname
+
+``` swift
+public var hostname: String?
+```
 
 ### `port`
 
