@@ -50,10 +50,10 @@
 <summary>Global Typealiases</summary>
 
   - [HttpClientDelegate](./HttpClientDelegate)
-  - [OnEventSubscription](./OnEventSubscription)
   - [SSDPHeaderHandler](./SSDPHeaderHandler)
   - [UPnPActionInvokeDelegate](./UPnPActionInvokeDelegate)
   - [UPnPScpdBuilderDelegate](./UPnPScpdBuilderDelegate)
+  - [eventSubscribeHandler](./eventSubscribeHandler)
 
 </details>
 

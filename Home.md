@@ -81,8 +81,8 @@
   - [SSDPHeaderHandler](./SSDPHeaderHandler):
     Handler Type
   - [UPnPActionInvokeDelegate](./UPnPActionInvokeDelegate)
-  - [OnEventSubscription](./OnEventSubscription):
-    On Event Subscription Type
+  - [eventSubscribeHandler](./eventSubscribeHandler):
+    On Event Subscription
   - [UPnPScpdBuilderDelegate](./UPnPScpdBuilderDelegate):
     UPnP Scpd Builder Delegate
 

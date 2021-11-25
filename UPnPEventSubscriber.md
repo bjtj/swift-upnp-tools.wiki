@@ -59,7 +59,7 @@ public var sid: String?
 Subscribe
 
 ``` swift
-public func subscribe(completeListener: ((UPnPEventSubscription) -> Void)? = nil) 
+public func subscribe(completeListener: (eventSubscribeHandler)? = nil) 
 ```
 
 ### `renewSubscribe()`

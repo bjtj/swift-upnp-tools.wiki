@@ -227,5 +227,5 @@ public func onEventProperty(listener: ((String, UPnPEventProperties) -> Void)?)
 Subscribe with service and completeListener (Optional)
 
 ``` swift
-@discardableResult public func subscribe(service: UPnPService, completeListener: ((UPnPEventSubscription) -> Void)? = nil) -> UPnPEventSubscriber? 
+@discardableResult public func subscribe(service: UPnPService, completeListener: (eventSubscribeHandler)? = nil) -> UPnPEventSubscriber? 
 ```
