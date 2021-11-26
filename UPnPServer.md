@@ -70,14 +70,6 @@ public var subscriptions
 
 ## Methods
 
-### `getEventSubscriptions(service:)`
-
-Get Event Subcscriptions with service
-
-``` swift
-public func getEventSubscriptions(service: UPnPService) -> [UPnPEventSubscription] 
-```
-
 ### `registerDevice(device:)`
 
 Register Devcie
@@ -140,22 +132,6 @@ Notify Byebye
 public class func notifyByebye(usn: UPnPUsn) 
 ```
 
-### `registerEventSubscription(subscription:)`
-
-Register Event Subscription
-
-``` swift
-public func registerEventSubscription(subscription: UPnPEventSubscription) 
-```
-
-### `unregisterEventSubscription(subscription:)`
-
-Unregister Event Subscription
-
-``` swift
-public func unregisterEventSubscription(subscription: UPnPEventSubscription) 
-```
-
 ### `onActionRequest(handler:)`
 
 On Action Request
@@ -216,12 +192,20 @@ On SSDP Header with address, SSDP Header
 public func onSSDPHeader(address: (hostname: String, port: Int32)?, ssdpHeader: SSDPHeader?) -> [SSDPHeader]? 
 ```
 
-### `setProperty(service:properties:)`
+### `setProperty(udn:serviceId:properties:)`
 
 Set Property with Service and properties
 
 ``` swift
-public func setProperty(service: UPnPService, properties: [String:String]) 
+public func setProperty(udn: String, serviceId: String, properties: [String:String]) 
+```
+
+### `getEventSubscriptions(udn:serviceId:)`
+
+Get Event Subcscriptions with service
+
+``` swift
+public func getEventSubscriptions(udn: String, serviceId: String) -> [UPnPEventSubscription] 
 ```
 
 ### `sendEventProperties(subscription:properties:)`

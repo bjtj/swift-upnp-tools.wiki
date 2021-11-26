@@ -12,13 +12,19 @@ public class UPnPEventSubscriber : TimeBase
 
 ## Initializers
 
-### `init(service:callbackUrls:timeout:)`
+### `init(udn:service:callbackUrls:timeout:)`
 
 ``` swift
-public init(service: UPnPService, callbackUrls: [URL], timeout: UInt64 = 1800) 
+public init(udn: String, service: UPnPService, callbackUrls: [URL], timeout: UInt64 = 1800) 
 ```
 
 ## Properties
+
+### `udn`
+
+``` swift
+public var udn: String
+```
 
 ### `service`
 
@@ -44,6 +50,14 @@ Callback Urls
 public var callbackUrls 
 ```
 
+### `subscription`
+
+Event Subscription
+
+``` swift
+public var subscription: UPnPEventSubscription?
+```
+
 ### `sid`
 
 SID (Subscription ID)
@@ -54,12 +68,12 @@ public var sid: String?
 
 ## Methods
 
-### `subscribe(completeListener:)`
+### `subscribe(completionHandler:)`
 
 Subscribe
 
 ``` swift
-public func subscribe(completeListener: (eventSubscribeHandler)? = nil) 
+public func subscribe(completionHandler: (eventSubscribeCompleteHandler)? = nil) 
 ```
 
 ### `renewSubscribe()`

@@ -8,13 +8,21 @@ public class UPnPScpdBuilder
 
 ## Initializers
 
-### `init(service:scpdHandler:)`
+### `init(device:service:completionHandler:)`
 
 ``` swift
-public init(service: UPnPService, scpdHandler: (UPnPScpdBuilderDelegate)?) 
+public init(device: UPnPDevice, service: UPnPService, completionHandler: (scpdBuildCompletionHandler)?) 
 ```
 
 ## Properties
+
+### `device`
+
+UPnP Device
+
+``` swift
+public var device: UPnPDevice
+```
 
 ### `service`
 
@@ -24,12 +32,12 @@ UPnP Service
 public var service: UPnPService
 ```
 
-### `scpdHandler`
+### `completionHandler`
 
 Scpd Handler
 
 ``` swift
-public var scpdHandler: UPnPScpdBuilderDelegate?
+public var completionHandler: scpdBuildCompletionHandler?
 ```
 
 ## Methods

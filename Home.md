@@ -30,12 +30,12 @@
     UPnP Device Model
   - [UPnPDeviceBuilder](./UPnPDeviceBuilder):
     UPnP Device Builder
-  - [UPnPEventSubscription](./UPnPEventSubscription):
-    UPnP Event Subscription Model
   - [UPnPEventProperties](./UPnPEventProperties):
     UPnP Event Properties
   - [UPnPEventSubscriber](./UPnPEventSubscriber):
     UPnP Event Subscriber
+  - [UPnPEventSubscription](./UPnPEventSubscription):
+    UPnP Event Subscription Model
   - [UPnPModel](./UPnPModel):
     UPnP Model (Base class)
   - [UPnPTimeBasedModel](./UPnPTimeBasedModel):
@@ -81,9 +81,13 @@
   - [SSDPHeaderHandler](./SSDPHeaderHandler):
     Handler Type
   - [UPnPActionInvokeDelegate](./UPnPActionInvokeDelegate)
-  - [eventSubscribeHandler](./eventSubscribeHandler):
-    On Event Subscription
-  - [UPnPScpdBuilderDelegate](./UPnPScpdBuilderDelegate):
+  - [scpdHandler](./scpdHandler):
+    scpdHandler
+  - [eventSubscribeCompleteHandler](./eventSubscribeCompleteHandler):
+    event subscribe handler
+  - [eventNotificationHandler](./eventNotificationHandler):
+    event property handler
+  - [scpdBuildCompletionHandler](./scpdBuildCompletionHandler):
     UPnP Scpd Builder Delegate
 
 # Global Functions

@@ -3,19 +3,19 @@
 UPnP Control Point Implementation
 
 ``` swift
-public class UPnPControlPoint : UPnPDeviceBuilderDelegate 
+public class UPnPControlPoint : UPnPDeviceBuilderDelegate, HttpRequestHandlerDelegate 
 ```
 
 ## Inheritance
 
-[`UPnPDeviceBuilderDelegate`](./UPnPDeviceBuilderDelegate)
+`HttpRequestHandlerDelegate`, [`UPnPDeviceBuilderDelegate`](./UPnPDeviceBuilderDelegate)
 
 ## Initializers
 
-### `init(httpServerBindHostname:httpServerBindPort:eventPropertyLisetner:)`
+### `init(httpServerBindHostname:httpServerBindPort:)`
 
 ``` swift
-public init(httpServerBindHostname: String? = nil, httpServerBindPort: Int = 0, eventPropertyLisetner: ((String, UPnPEventProperties) -> Void)? = nil) 
+public init(httpServerBindHostname: String? = nil, httpServerBindPort: Int = 0) 
 ```
 
 ## Properties
@@ -60,30 +60,6 @@ devices
 public var devices 
 ```
 
-### `delegate`
-
-delegate
-
-``` swift
-public var delegate: UPnPControlPointDelegate?
-```
-
-### `eventSubscribers`
-
-event subscribers
-
-``` swift
-public var eventSubscribers 
-```
-
-### `eventPropertyLisetner`
-
-event property listener
-
-``` swift
-public var eventPropertyLisetner: ((String, UPnPEventProperties) -> Void)?
-```
-
 ## Methods
 
 ### `getEventSubscriber(sid:)`
@@ -110,12 +86,32 @@ Get device with UDN
 public func getDevice(udn: String) -> UPnPDevice? 
 ```
 
+### `addEventNotificationHandler(eventHandler:)`
+
+add event notification handler
+
+``` swift
+public func addEventNotificationHandler(eventHandler: eventNotificationHandler?) 
+```
+
 ### `startHttpServer()`
 
 Start HTTP Server
 
 ``` swift
 public func startHttpServer() 
+```
+
+### `onHeaderCompleted(header:request:response:)`
+
+``` swift
+public func onHeaderCompleted(header: HttpHeader, request: HttpRequest, response: HttpResponse) throws 
+```
+
+### `onBodyCompleted(body:request:response:)`
+
+``` swift
+public func onBodyCompleted(body: Data?, request: HttpRequest, response: HttpResponse) throws 
 ```
 
 ### `startSsdpReceiver()`
@@ -198,34 +194,26 @@ Remove Device with UDN
 public func removeDevice(udn: String) 
 ```
 
-### `invoke(service:actionRequest:completeHandler:)`
+### `invoke(service:actionRequest:completionHandler:)`
 
 Invoek with Service and actionRequest
 
 ``` swift
-public func invoke(service: UPnPService, actionRequest: UPnPActionRequest, completeHandler: (UPnPActionInvokeDelegate)?) 
+public func invoke(service: UPnPService, actionRequest: UPnPActionRequest, completionHandler: (UPnPActionInvokeDelegate)?) 
 ```
 
-### `invoke(service:actionName:fields:completeHandler:)`
+### `invoke(service:actionName:fields:completionHandler:)`
 
-Invoke with Service and action, properties, completeHandler (Optional)
+Invoke with Service and action, properties, completionHandler (Optional)
 
 ``` swift
-public func invoke(service: UPnPService, actionName: String, fields: OrderedProperties, completeHandler: (UPnPActionInvokeDelegate)?) 
+public func invoke(service: UPnPService, actionName: String, fields: OrderedProperties, completionHandler: (UPnPActionInvokeDelegate)?) 
 ```
 
-### `onEventProperty(listener:)`
+### `subscribe(udn:service:completionHandler:)`
 
-On Event Property with listener (Optional)
-
-``` swift
-public func onEventProperty(listener: ((String, UPnPEventProperties) -> Void)?) 
-```
-
-### `subscribe(service:completeListener:)`
-
-Subscribe with service and completeListener (Optional)
+Subscribe with service
 
 ``` swift
-@discardableResult public func subscribe(service: UPnPService, completeListener: (eventSubscribeHandler)? = nil) -> UPnPEventSubscriber? 
+@discardableResult public func subscribe(udn: String, service: UPnPService, completionHandler: (eventSubscribeCompleteHandler)? = nil) -> UPnPEventSubscriber? 
 ```

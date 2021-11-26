@@ -12,10 +12,10 @@ public class UPnPEventSubscription : TimeBase
 
 ## Initializers
 
-### `init(service:sid:callbackUrls:timeout:)`
+### `init(udn:service:sid:callbackUrls:timeout:)`
 
 ``` swift
-public init(service: UPnPService?, sid: String, callbackUrls: [URL] = [], timeout: UInt64 = 1800) 
+public init(udn: String, service: UPnPService, sid: String, callbackUrls: [URL] = [], timeout: UInt64 = 1800) 
 ```
 
 ## Properties
@@ -34,6 +34,14 @@ Callback URLs
 
 ``` swift
 public var callbackUrls 
+```
+
+### `udn`
+
+UDN
+
+``` swift
+public var udn: String
 ```
 
 ### `service`
@@ -58,8 +66,8 @@ public var timeoutString: String
 
 ## Methods
 
-### `generate(service:callbackUrls:)`
+### `make(udn:service:callbackUrls:)`
 
 ``` swift
-public static func generate(service: UPnPService, callbackUrls: [URL]) -> UPnPEventSubscription 
+public static func make(udn: String, service: UPnPService, callbackUrls: [URL]) -> UPnPEventSubscription 
 ```

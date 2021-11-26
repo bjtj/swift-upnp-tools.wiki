@@ -52,8 +52,10 @@
   - [HttpClientDelegate](./HttpClientDelegate)
   - [SSDPHeaderHandler](./SSDPHeaderHandler)
   - [UPnPActionInvokeDelegate](./UPnPActionInvokeDelegate)
-  - [UPnPScpdBuilderDelegate](./UPnPScpdBuilderDelegate)
-  - [eventSubscribeHandler](./eventSubscribeHandler)
+  - [eventNotificationHandler](./eventNotificationHandler)
+  - [eventSubscribeCompleteHandler](./eventSubscribeCompleteHandler)
+  - [scpdBuildCompletionHandler](./scpdBuildCompletionHandler)
+  - [scpdHandler](./scpdHandler)
 
 </details>
 

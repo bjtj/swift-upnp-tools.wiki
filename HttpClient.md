@@ -32,10 +32,10 @@ public init(url: URL, method: String?, data: Data?, contentType: String?, delega
 public init(url: URL, method: String?, fields: [KeyValuePair]?, delegate: HttpClientDelegate?) 
 ```
 
-### `init(url:method:data:fields:delegate:)`
+### `init(url:method:data:contentType:fields:delegate:)`
 
 ``` swift
-public init(url: URL, method: String?, data: Data?, fields: [KeyValuePair]?, delegate: HttpClientDelegate?) 
+public init(url: URL, method: String?, data: Data?, contentType: String?, fields: [KeyValuePair]?, delegate: HttpClientDelegate?) 
 ```
 
 ## Methods
