@@ -3,12 +3,12 @@
 UPnP Server Implementation
 
 ``` swift
-public class UPnPServer : HttpRequestHandlerDelegate 
+public class UPnPServer : HttpRequestHandler 
 ```
 
 ## Inheritance
 
-`HttpRequestHandlerDelegate`
+`HttpRequestHandler`
 
 ## Initializers
 

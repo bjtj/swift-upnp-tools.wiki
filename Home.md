@@ -90,17 +90,10 @@
     event subscribe renew handler
   - [eventUnsubscribeCompleteHandler](./eventUnsubscribeCompleteHandler):
     event unsubscribe handler
-  - [eventNotificationHandler](./eventNotificationHandler):
+  - [notificationHandler](./notificationHandler):
     event property handler
   - [scpdBuildCompletionHandler](./scpdBuildCompletionHandler):
     UPnP Scpd Builder Delegate
-
-# Global Functions
-
-  - [readCallbackUrls(text:​)](./readCallbackUrls\(text_\)):
-    Read Callback URLs
-  - [unwrap(text:​prefix:​suffix:​)](./unwrap\(text_prefix_suffix_\)):
-    Unwrap
 
 # Extensions
 

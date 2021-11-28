@@ -8,10 +8,10 @@ public class SSDPReceiver
 
 ## Initializers
 
-### `init(handler:)`
+### `init?(handler:)`
 
 ``` swift
-public init(handler: SSDPHeaderHandler? = nil) 
+public init?(handler: SSDPHeaderHandler? = nil) throws 
 ```
 
 ## Properties

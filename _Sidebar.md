@@ -52,21 +52,13 @@
   - [HttpClientDelegate](./HttpClientDelegate)
   - [SSDPHeaderHandler](./SSDPHeaderHandler)
   - [UPnPActionInvokeDelegate](./UPnPActionInvokeDelegate)
-  - [eventNotificationHandler](./eventNotificationHandler)
   - [eventRenewSubscribeCompleteHandler](./eventRenewSubscribeCompleteHandler)
   - [eventSubscribeCompleteHandler](./eventSubscribeCompleteHandler)
   - [eventUnsubscribeCompleteHandler](./eventUnsubscribeCompleteHandler)
+  - [notificationHandler](./notificationHandler)
   - [scpdBuildCompletionHandler](./scpdBuildCompletionHandler)
   - [scpdHandler](./scpdHandler)
   - [ssdpHandler](./ssdpHandler)
-
-</details>
-
-<details>
-<summary>Global Functions</summary>
-
-  - [readCallbackUrls(text:)](./readCallbackUrls\(text_\))
-  - [unwrap(text:prefix:suffix:)](./unwrap\(text_prefix_suffix_\))
 
 </details>
 

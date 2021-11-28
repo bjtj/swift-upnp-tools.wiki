@@ -3,12 +3,12 @@
 UPnP Control Point Implementation
 
 ``` swift
-public class UPnPControlPoint : UPnPDeviceBuilderDelegate, HttpRequestHandlerDelegate 
+public class UPnPControlPoint : UPnPDeviceBuilderDelegate, HttpRequestHandler 
 ```
 
 ## Inheritance
 
-`HttpRequestHandlerDelegate`, [`UPnPDeviceBuilderDelegate`](./UPnPDeviceBuilderDelegate)
+`HttpRequestHandler`, [`UPnPDeviceBuilderDelegate`](./UPnPDeviceBuilderDelegate)
 
 ## Initializers
 
@@ -26,6 +26,14 @@ is running
 
 ``` swift
 public var running: Bool 
+```
+
+### `suspended`
+
+is suspended
+
+``` swift
+public var suspended: Bool 
 ```
 
 ### `hostname`
@@ -70,20 +78,36 @@ public var devices
 
 ## Methods
 
-### `getEventSubscriber(sid:)`
-
-Get Event Subscriber with sid (subscription id)
-
-``` swift
-public func getEventSubscriber(sid: String) -> UPnPEventSubscriber? 
-```
-
 ### `run()`
 
 Start UPnP Control Point
 
 ``` swift
 public func run() throws 
+```
+
+### `finish()`
+
+Stop UPnP Control Point
+
+``` swift
+public func finish() 
+```
+
+### `suspend()`
+
+suspend
+
+``` swift
+public func suspend() 
+```
+
+### `resume()`
+
+resume
+
+``` swift
+public func resume() throws 
 ```
 
 ### `getDevice(udn:)`
@@ -94,29 +118,33 @@ Get device with UDN
 public func getDevice(udn: String) -> UPnPDevice? 
 ```
 
-### `addEventNotificationHandler(eventHandler:)`
+### `addNotificationHandler(notificationHandler:)`
 
-add event notification handler
+add notification handler
 
 ``` swift
-public func addEventNotificationHandler(eventHandler: eventNotificationHandler?) 
+public func addNotificationHandler(notificationHandler: notificationHandler?) 
 ```
 
-### `startHttpServer()`
+### `startHttpServer(readyHandler:)`
 
 Start HTTP Server
 
 ``` swift
-public func startHttpServer() 
+public func startHttpServer(readyHandler: ((HttpServer, Error?) -> Void)? = nil) 
 ```
 
 ### `onHeaderCompleted(header:request:response:)`
+
+when http request header completed
 
 ``` swift
 public func onHeaderCompleted(header: HttpHeader, request: HttpRequest, response: HttpResponse) throws 
 ```
 
 ### `onBodyCompleted(body:request:response:)`
+
+when http request body completed
 
 ``` swift
 public func onBodyCompleted(body: Data?, request: HttpRequest, response: HttpResponse) throws 
@@ -128,14 +156,6 @@ Start SSDP Receiver
 
 ``` swift
 public func startSsdpReceiver() 
-```
-
-### `finish()`
-
-Stop UPnP Control Point
-
-``` swift
-public func finish() 
 ```
 
 ### `sendMsearch(st:mx:ssdpHandler:)`
@@ -228,8 +248,48 @@ Subscribe with service
 
 ### `unsubscribe(sid:completionHandler:)`
 
-unsubscribe event
+unsubscribe event with sid
 
 ``` swift
 public func unsubscribe(sid: String, completionHandler: eventUnsubscribeCompleteHandler? = nil) -> Void 
+```
+
+### `unsubscribe(subscriber:completionHandler:)`
+
+unsubscribe event with subscriber
+
+``` swift
+public func unsubscribe(subscriber: UPnPEventSubscriber, completionHandler: eventUnsubscribeCompleteHandler? = nil) 
+```
+
+### `getEventSubscriber(sid:)`
+
+Get Event Subscriber with sid (subscription id)
+
+``` swift
+public func getEventSubscriber(sid: String) -> UPnPEventSubscriber? 
+```
+
+### `getEventSubscribers(forUdn:)`
+
+Get Event Subscribers for UDN
+
+``` swift
+public func getEventSubscribers(forUdn udn: String) -> [UPnPEventSubscriber] 
+```
+
+### `getEventSubscribers(forUdn:forServiceId:)`
+
+Get Event Subscribers for UDN and Service Id
+
+``` swift
+public func getEventSubscribers(forUdn udn: String, forServiceId serviceId: String) -> [UPnPEventSubscriber] 
+```
+
+### `getEventSubscribers(forServiceId:)`
+
+Get Event Subscribers for Service Id
+
+``` swift
+public func getEventSubscribers(forServiceId serviceId: String) -> [UPnPEventSubscriber] 
 ```
