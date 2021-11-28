@@ -53,9 +53,12 @@
   - [SSDPHeaderHandler](./SSDPHeaderHandler)
   - [UPnPActionInvokeDelegate](./UPnPActionInvokeDelegate)
   - [eventNotificationHandler](./eventNotificationHandler)
+  - [eventRenewSubscribeCompleteHandler](./eventRenewSubscribeCompleteHandler)
   - [eventSubscribeCompleteHandler](./eventSubscribeCompleteHandler)
+  - [eventUnsubscribeCompleteHandler](./eventUnsubscribeCompleteHandler)
   - [scpdBuildCompletionHandler](./scpdBuildCompletionHandler)
   - [scpdHandler](./scpdHandler)
+  - [ssdpHandler](./ssdpHandler)
 
 </details>
 

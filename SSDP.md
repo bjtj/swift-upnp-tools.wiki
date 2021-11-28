@@ -27,7 +27,7 @@ public static var MCAST_PORT = 1900
 Send m-search
 
 ``` swift
-public static func sendMsearch(st: String, mx: Int, handler: (((String, Int32)?, SSDPHeader?) -> Void)? = nil) 
+public static func sendMsearch(st: String, mx: Int, handler: (ssdpHandler)? = nil) 
 ```
 
 ### `notify(properties:)`

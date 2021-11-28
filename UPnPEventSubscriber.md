@@ -12,10 +12,10 @@ public class UPnPEventSubscriber : TimeBase
 
 ## Initializers
 
-### `init(udn:service:callbackUrls:timeout:)`
+### `init?(udn:service:callbackUrls:timeout:)`
 
 ``` swift
-public init(udn: String, service: UPnPService, callbackUrls: [URL], timeout: UInt64 = 1800) 
+public init?(udn: String, service: UPnPService, callbackUrls: [URL], timeout: UInt64 = 1800) 
 ```
 
 ## Properties
@@ -76,18 +76,18 @@ Subscribe
 public func subscribe(completionHandler: (eventSubscribeCompleteHandler)? = nil) 
 ```
 
-### `renewSubscribe()`
+### `renewSubscribe(completionHandler:)`
 
 Review Subscription
 
 ``` swift
-public func renewSubscribe() 
+public func renewSubscribe(completionHandler: eventRenewSubscribeCompleteHandler? = nil) 
 ```
 
-### `unsubscribe()`
+### `unsubscribe(completionHandler:)`
 
 Unsubscribe
 
 ``` swift
-public func unsubscribe() 
+public func unsubscribe(completionHandler: eventUnsubscribeCompleteHandler? = nil) 
 ```

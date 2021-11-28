@@ -20,6 +20,14 @@ public init(httpServerBindHostname: String? = nil, httpServerBindPort: Int = 0)
 
 ## Properties
 
+### `running`
+
+is running
+
+``` swift
+public var running: Bool 
+```
+
 ### `hostname`
 
 http server bind hostname
@@ -130,12 +138,12 @@ Stop UPnP Control Point
 public func finish() 
 ```
 
-### `sendMsearch(st:mx:)`
+### `sendMsearch(st:mx:ssdpHandler:)`
 
 Send M-SEARCH with ST (Service Type) and MX (Max)
 
 ``` swift
-public func sendMsearch(st: String, mx: Int) 
+public func sendMsearch(st: String, mx: Int, ssdpHandler: ssdpHandler? = nil) 
 ```
 
 ### `onSSDPHeader(address:ssdpHeader:)`
@@ -216,4 +224,12 @@ Subscribe with service
 
 ``` swift
 @discardableResult public func subscribe(udn: String, service: UPnPService, completionHandler: (eventSubscribeCompleteHandler)? = nil) -> UPnPEventSubscriber? 
+```
+
+### `unsubscribe(sid:completionHandler:)`
+
+unsubscribe event
+
+``` swift
+public func unsubscribe(sid: String, completionHandler: eventUnsubscribeCompleteHandler? = nil) -> Void 
 ```

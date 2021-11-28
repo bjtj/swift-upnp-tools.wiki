@@ -78,6 +78,7 @@
 
   - [HttpClientDelegate](./HttpClientDelegate):
     Http Client Delegate
+  - [ssdpHandler](./ssdpHandler)
   - [SSDPHeaderHandler](./SSDPHeaderHandler):
     Handler Type
   - [UPnPActionInvokeDelegate](./UPnPActionInvokeDelegate)
@@ -85,6 +86,10 @@
     scpdHandler
   - [eventSubscribeCompleteHandler](./eventSubscribeCompleteHandler):
     event subscribe handler
+  - [eventRenewSubscribeCompleteHandler](./eventRenewSubscribeCompleteHandler):
+    event subscribe renew handler
+  - [eventUnsubscribeCompleteHandler](./eventUnsubscribeCompleteHandler):
+    event unsubscribe handler
   - [eventNotificationHandler](./eventNotificationHandler):
     event property handler
   - [scpdBuildCompletionHandler](./scpdBuildCompletionHandler):

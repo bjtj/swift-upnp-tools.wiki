@@ -16,6 +16,14 @@ public init(handler: SSDPHeaderHandler? = nil)
 
 ## Properties
 
+### `running`
+
+is running
+
+``` swift
+public var running: Bool 
+```
+
 ### `handler`
 
 SSDP header handler
