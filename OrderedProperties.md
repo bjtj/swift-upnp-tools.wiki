@@ -18,8 +18,6 @@ public init()
 
 ### `fields`
 
-fields
-
 ``` swift
 public var fields 
 ```

@@ -1,6 +1,6 @@
 # UPnPTimeBasedModel
 
-UPnP Time Base Model (Base class)
+UPnP Time Based Model (Base class)
 
 ``` swift
 public class UPnPTimeBasedModel : UPnPModel 

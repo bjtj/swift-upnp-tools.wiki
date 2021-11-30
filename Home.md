@@ -1,11 +1,5 @@
 # Types
 
-  - [KeyValuePair](./KeyValuePair):
-    Key Value Pair
-  - [OrderedProperties](./OrderedProperties):
-    Ordered Properties
-  - [OrderedCaseInsensitiveProperties](./OrderedCaseInsensitiveProperties):
-    Ordered Case-Insensitive Properties
   - [HttpClient](./HttpClient):
     Simple Http Client
   - [SSDP](./SSDP):
@@ -15,7 +9,7 @@
   - [SSDPReceiver](./SSDPReceiver):
     SSDP Receiver
   - [TimeBase](./TimeBase):
-    Time Base Helper
+    Time based object
   - [UPnPAction](./UPnPAction):
     UPnP Action (Model)
   - [UPnPActionArgument](./UPnPActionArgument):
@@ -39,7 +33,7 @@
   - [UPnPModel](./UPnPModel):
     UPnP Model (Base class)
   - [UPnPTimeBasedModel](./UPnPTimeBasedModel):
-    UPnP Time Base Model (Base class)
+    UPnP Time Based Model (Base class)
   - [UPnPScpd](./UPnPScpd):
     UPnP Scpd (Model)
   - [UPnPScpdBuilder](./UPnPScpdBuilder):
@@ -58,13 +52,19 @@
     UPnP State Variable (Model)
   - [UPnPUsn](./UPnPUsn):
     UPnP Usn
+  - [KeyValuePair](./KeyValuePair):
+    Key Value Pair
+  - [OrderedCaseInsensitiveProperties](./OrderedCaseInsensitiveProperties):
+    Ordered Case-Insensitive Properties
+  - [OrderedProperties](./OrderedProperties):
+    Ordered Properties
   - [XmlTag](./XmlTag):
     Xml Tag Helper
-  - [NTS](./NTS):
-    NTS.swift
   - [UPnPActionArgumentDirection](./UPnPActionArgumentDirection):
     UPnP Action Argument Direction
   - [UPnPError](./UPnPError)
+  - [UPnPNts](./UPnPNts):
+    UPnP NTS (Notification Types)
   - [UPnPServiceBuildStatus](./UPnPServiceBuildStatus)
 
 # Protocols
@@ -76,8 +76,8 @@
 
 # Global Typealiases
 
-  - [HttpClientDelegate](./HttpClientDelegate):
-    Http Client Delegate
+  - [httpClientHandler](./httpClientHandler):
+    Http Client Handler
   - [ssdpHandler](./ssdpHandler)
   - [SSDPHeaderHandler](./SSDPHeaderHandler):
     Handler Type

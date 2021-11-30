@@ -3,7 +3,6 @@
 
   - [HttpClient](./HttpClient)
   - [KeyValuePair](./KeyValuePair)
-  - [NTS](./NTS)
   - [OrderedCaseInsensitiveProperties](./OrderedCaseInsensitiveProperties)
   - [OrderedProperties](./OrderedProperties)
   - [SSDP](./SSDP)
@@ -23,6 +22,7 @@
   - [UPnPEventSubscriber](./UPnPEventSubscriber)
   - [UPnPEventSubscription](./UPnPEventSubscription)
   - [UPnPModel](./UPnPModel)
+  - [UPnPNts](./UPnPNts)
   - [UPnPScpd](./UPnPScpd)
   - [UPnPScpdBuilder](./UPnPScpdBuilder)
   - [UPnPServer](./UPnPServer)
@@ -49,12 +49,12 @@
 <details>
 <summary>Global Typealiases</summary>
 
-  - [HttpClientDelegate](./HttpClientDelegate)
   - [SSDPHeaderHandler](./SSDPHeaderHandler)
   - [UPnPActionInvokeDelegate](./UPnPActionInvokeDelegate)
   - [eventRenewSubscribeCompleteHandler](./eventRenewSubscribeCompleteHandler)
   - [eventSubscribeCompleteHandler](./eventSubscribeCompleteHandler)
   - [eventUnsubscribeCompleteHandler](./eventUnsubscribeCompleteHandler)
+  - [httpClientHandler](./httpClientHandler)
   - [notificationHandler](./notificationHandler)
   - [scpdBuildCompletionHandler](./scpdBuildCompletionHandler)
   - [scpdHandler](./scpdHandler)

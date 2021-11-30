@@ -1,6 +1,6 @@
 # TimeBase
 
-Time Base Helper
+Time based object
 
 ``` swift
 public class TimeBase 

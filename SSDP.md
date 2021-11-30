@@ -10,11 +10,15 @@ public class SSDP
 
 ### `MCAST_HOST`
 
+Multicast hostname
+
 ``` swift
 public static var MCAST_HOST = "239.255.255.250"
 ```
 
 ### `MCAST_PORT`
+
+Multicast port
 
 ``` swift
 public static var MCAST_PORT = 1900
@@ -29,6 +33,12 @@ Send m-search
 ``` swift
 public static func sendMsearch(st: String, mx: Int, handler: (ssdpHandler)? = nil) 
 ```
+
+#### Parameters
+
+  - st: service type
+  - mx: max timeout
+  - handler: ssdp handler
 
 ### `notify(properties:)`
 

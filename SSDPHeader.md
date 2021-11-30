@@ -87,7 +87,7 @@ public var isNotifyByeBye: Bool
 NTS (Notify Types)
 
 ``` swift
-public var nts: NTS? 
+public var nts: UPnPNts? 
 ```
 
 ### `usn`
