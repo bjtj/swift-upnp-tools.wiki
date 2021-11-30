@@ -44,12 +44,12 @@ build status
 public var buildStatus: UPnPServiceBuildStatus
 ```
 
-### `errorString`
+### `error`
 
 error string
 
 ``` swift
-public var errorString: String?
+public var error: Error?
 ```
 
 ### `serviceId`

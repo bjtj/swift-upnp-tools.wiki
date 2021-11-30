@@ -12,26 +12,12 @@ public class SSDPHeader : OrderedCaseInsensitiveProperties
 
 ## Properties
 
-### `firstLineParts`
-
-first line parts
-
-``` swift
-public var firstLineParts: [String] = []
-```
-
-### `_firstLine`
+### `firstLine`
 
 firstline
 
 ``` swift
-public var _firstLine: String = ""
-```
-
-### `firstLine`
-
-``` swift
-public var firstLine: String? 
+public var firstLine: String 
 ```
 
 ### `isMsearch`
@@ -111,5 +97,5 @@ public var description: String
 Read from string
 
 ``` swift
-public static func read(text: String) -> SSDPHeader 
+public static func read(text: String) -> SSDPHeader? 
 ```

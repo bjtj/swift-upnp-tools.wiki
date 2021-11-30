@@ -1,5 +1,7 @@
 # UPnPError
 
+UPnP Error
+
 ``` swift
 public enum UPnPError: Error 
 ```
@@ -14,4 +16,10 @@ public enum UPnPError: Error
 
 ``` swift
 case custom(string: String)
+```
+
+### `readFailed`
+
+``` swift
+case readFailed(string: String)
 ```

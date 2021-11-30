@@ -10,6 +10,24 @@ public class UPnPControlPoint : UPnPDeviceBuilderDelegate, HttpRequestHandler
 
 `HttpRequestHandler`, [`UPnPDeviceBuilderDelegate`](./UPnPDeviceBuilderDelegate)
 
+## Nested Type Aliases
+
+### `scpdHandler`
+
+scpdHandler
+
+``` swift
+public typealias scpdHandler = ((UPnPDevice?, UPnPService?, UPnPScpd?, Error?) -> Void)
+```
+
+  - Parameter device
+
+  - Parameter service
+
+  - Parameter scpd
+
+  - Parameter error
+
 ## Initializers
 
 ### `init(httpServerBindHostname:httpServerBindPort:)`
@@ -123,7 +141,7 @@ public func getDevice(udn: String) -> UPnPDevice?
 add notification handler
 
 ``` swift
-public func addNotificationHandler(notificationHandler: notificationHandler?) 
+public func addNotificationHandler(notificationHandler: UPnPEventSubscriber.eventNotificationHandler?) 
 ```
 
 ### `startHttpServer(readyHandler:)`
@@ -163,7 +181,7 @@ public func startSsdpReceiver()
 Send M-SEARCH with ST (Service Type) and MX (Max)
 
 ``` swift
-public func sendMsearch(st: String, mx: Int, ssdpHandler: ssdpHandler? = nil) 
+public func sendMsearch(st: String, mx: Int, ssdpHandler: SSDP.ssdpHandler? = nil) 
 ```
 
 ### `onSSDPHeader(address:ssdpHeader:)`
@@ -227,7 +245,7 @@ public func removeDevice(udn: String)
 Invoek with Service and actionRequest
 
 ``` swift
-public func invoke(service: UPnPService, actionRequest: UPnPActionRequest, completionHandler: (UPnPActionInvokeDelegate)?) 
+public func invoke(service: UPnPService, actionRequest: UPnPActionRequest, completionHandler: (UPnPActionInvoke.invokeCompletionHandler)?) 
 ```
 
 ### `invoke(service:actionName:fields:completionHandler:)`
@@ -235,7 +253,7 @@ public func invoke(service: UPnPService, actionRequest: UPnPActionRequest, compl
 Invoke with Service and action, properties, completionHandler (Optional)
 
 ``` swift
-public func invoke(service: UPnPService, actionName: String, fields: OrderedProperties, completionHandler: (UPnPActionInvokeDelegate)?) 
+public func invoke(service: UPnPService, actionName: String, fields: OrderedProperties, completionHandler: (UPnPActionInvoke.invokeCompletionHandler)?) 
 ```
 
 ### `subscribe(udn:service:completionHandler:)`
@@ -243,7 +261,7 @@ public func invoke(service: UPnPService, actionName: String, fields: OrderedProp
 Subscribe with service
 
 ``` swift
-@discardableResult public func subscribe(udn: String, service: UPnPService, completionHandler: (eventSubscribeCompleteHandler)? = nil) -> UPnPEventSubscriber? 
+@discardableResult public func subscribe(udn: String, service: UPnPService, completionHandler: (UPnPEventSubscriber.subscribeCompletionHandler)? = nil) -> UPnPEventSubscriber? 
 ```
 
 ### `unsubscribe(sid:completionHandler:)`
@@ -251,7 +269,7 @@ Subscribe with service
 unsubscribe event with sid
 
 ``` swift
-public func unsubscribe(sid: String, completionHandler: eventUnsubscribeCompleteHandler? = nil) -> Void 
+public func unsubscribe(sid: String, completionHandler: UPnPEventSubscriber.unsubscribeCompletionHandler? = nil) -> Void 
 ```
 
 ### `unsubscribe(subscriber:completionHandler:)`
@@ -259,7 +277,7 @@ public func unsubscribe(sid: String, completionHandler: eventUnsubscribeComplete
 unsubscribe event with subscriber
 
 ``` swift
-public func unsubscribe(subscriber: UPnPEventSubscriber, completionHandler: eventUnsubscribeCompleteHandler? = nil) 
+public func unsubscribe(subscriber: UPnPEventSubscriber, completionHandler: UPnPEventSubscriber.unsubscribeCompletionHandler? = nil) 
 ```
 
 ### `getEventSubscriber(sid:)`

@@ -6,12 +6,30 @@ UPnP Scpd Builder
 public class UPnPScpdBuilder 
 ```
 
+## Nested Type Aliases
+
+### `completionHandler`
+
+UPnP Scpd Builder Delegate
+
+``` swift
+public typealias completionHandler = (UPnPDevice?, UPnPService?, UPnPScpd?, Error?) -> Void
+```
+
+  - Parameter device
+
+  - Parameter service
+
+  - Parameter scpd
+
+  - Parameter error
+
 ## Initializers
 
 ### `init(device:service:completionHandler:)`
 
 ``` swift
-public init(device: UPnPDevice, service: UPnPService, completionHandler: (scpdBuildCompletionHandler)?) 
+public init(device: UPnPDevice, service: UPnPService, completionHandler: (completionHandler)?) 
 ```
 
 ## Properties
@@ -37,7 +55,7 @@ public var service: UPnPService
 Scpd Handler
 
 ``` swift
-public var completionHandler: scpdBuildCompletionHandler?
+public var completionHandler: completionHandler?
 ```
 
 ## Methods

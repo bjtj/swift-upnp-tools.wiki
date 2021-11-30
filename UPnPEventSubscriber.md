@@ -10,12 +10,64 @@ public class UPnPEventSubscriber : TimeBase
 
 [`TimeBase`](./TimeBase)
 
+## Nested Type Aliases
+
+### `subscribeCompletionHandler`
+
+Subscribe Completion Handler
+
+``` swift
+public typealias subscribeCompletionHandler = (UPnPEventSubscriber?, Error?) -> Void
+```
+
+  - Parameter subscriber
+
+  - Parameter error
+
+### `renewSubscribeCompletionHandler`
+
+Renew subscribe completion handler
+
+``` swift
+public typealias renewSubscribeCompletionHandler = (String, Error?) -> Void
+```
+
+  - Parameter sid
+
+  - Parameter error
+
+### `unsubscribeCompletionHandler`
+
+Unsubscribe completion handler
+
+``` swift
+public typealias unsubscribeCompletionHandler = (String, Error?) -> Void
+```
+
+  - Parameter sid
+
+  - Parameter error
+
+### `eventNotificationHandler`
+
+Notification handler
+
+``` swift
+public typealias eventNotificationHandler = (UPnPEventSubscriber?, UPnPEventProperties?, Error?) -> Void
+```
+
+  - Parameter subscriber
+
+  - Parameter properties
+
+  - Parameter error
+
 ## Initializers
 
 ### `init?(udn:service:callbackUrls:timeout:notificationHandler:)`
 
 ``` swift
-public init?(udn: String, service: UPnPService, callbackUrls: [URL], timeout: UInt64 = 1800, notificationHandler: notificationHandler? = nil) 
+public init?(udn: String, service: UPnPService, callbackUrls: [URL], timeout: UInt64 = 1800, notificationHandler: eventNotificationHandler? = nil) 
 ```
 
 ## Properties
@@ -75,7 +127,7 @@ public var sid: String?
 Subscribe
 
 ``` swift
-public func subscribe(completionHandler: (eventSubscribeCompleteHandler)? = nil) 
+public func subscribe(completionHandler: (subscribeCompletionHandler)? = nil) 
 ```
 
 ### `renewSubscribe(completionHandler:)`
@@ -83,7 +135,7 @@ public func subscribe(completionHandler: (eventSubscribeCompleteHandler)? = nil)
 Review Subscription
 
 ``` swift
-public func renewSubscribe(completionHandler: eventRenewSubscribeCompleteHandler? = nil) 
+public func renewSubscribe(completionHandler: renewSubscribeCompletionHandler? = nil) 
 ```
 
 ### `unsubscribe(completionHandler:)`
@@ -91,7 +143,7 @@ public func renewSubscribe(completionHandler: eventRenewSubscribeCompleteHandler
 Unsubscribe
 
 ``` swift
-public func unsubscribe(completionHandler: eventUnsubscribeCompleteHandler? = nil) 
+public func unsubscribe(completionHandler: unsubscribeCompletionHandler? = nil) 
 ```
 
 ### `onNotification(notificationHandler:)`
@@ -99,7 +151,7 @@ public func unsubscribe(completionHandler: eventUnsubscribeCompleteHandler? = ni
 set on notification handler
 
 ``` swift
-public func onNotification(notificationHandler: notificationHandler?) 
+public func onNotification(notificationHandler: eventNotificationHandler?) 
 ```
 
 ### `handleNotification(properties:error:)`

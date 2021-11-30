@@ -14,7 +14,7 @@ public class UPnPScpd : UPnPModel
 
 ### `specVersion`
 
-sepc version
+Sepc Version
 
 ``` swift
 public var specVersion: UPnPSpecVersion?
@@ -38,7 +38,7 @@ public var stateVariables
 
 ### `xmlDocument`
 
-get xml document
+Get scpd xml document
 
 ``` swift
 public var xmlDocument: String 
@@ -52,7 +52,7 @@ public var description: String
 
 ### `actionListXml`
 
-get action list in xml format
+Get action list in xml format
 
 ``` swift
 public var actionListXml: String 
@@ -60,7 +60,7 @@ public var actionListXml: String
 
 ### `serviceStateTableXml`
 
-get service state table in xml format
+Get service state table in xml format
 
 ``` swift
 public var serviceStateTableXml: String 
@@ -70,7 +70,7 @@ public var serviceStateTableXml: String
 
 ### `getAction(name:)`
 
-get action with name
+Get action with name
 
 ``` swift
 public func getAction(name: String) -> UPnPAction? 
@@ -78,7 +78,7 @@ public func getAction(name: String) -> UPnPAction?
 
 ### `getStateVariable(name:)`
 
-get state variable with name
+Get state variable with name
 
 ``` swift
 public func getStateVariable(name: String) -> UPnPStateVariable? 
@@ -86,7 +86,7 @@ public func getStateVariable(name: String) -> UPnPStateVariable?
 
 ### `read(xmlString:)`
 
-read from xml string
+Read scpd from xml string
 
 ``` swift
 public static func read(xmlString: String) -> UPnPScpd? 
@@ -94,7 +94,7 @@ public static func read(xmlString: String) -> UPnPScpd?
 
 ### `readActionList(xmlElement:)`
 
-read action list from xml element
+Read action list from xml element
 
 ``` swift
 public static func readActionList(xmlElement: XmlElement) -> [UPnPAction] 
@@ -102,7 +102,7 @@ public static func readActionList(xmlElement: XmlElement) -> [UPnPAction]
 
 ### `readStateVariables(xmlElement:)`
 
-read state variables from xml element
+Read state variables from xml element
 
 ``` swift
 public static func readStateVariables(xmlElement: XmlElement) -> [UPnPStateVariable] 

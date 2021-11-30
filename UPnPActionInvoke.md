@@ -6,12 +6,26 @@ UPnP Action Invoke
 public class UPnPActionInvoke 
 ```
 
+## Nested Type Aliases
+
+### `invokeCompletionHandler`
+
+action invoke completion handler
+
+``` swift
+public typealias invokeCompletionHandler = ((UPnPSoapResponse?, Error?) -> Void)
+```
+
+  - Parameter upnp soap response
+
+  - Parameter error
+
 ## Initializers
 
 ### `init(url:soapRequest:completionHandler:)`
 
 ``` swift
-public init(url: URL, soapRequest: UPnPSoapRequest, completionHandler: (UPnPActionInvokeDelegate)?) 
+public init(url: URL, soapRequest: UPnPSoapRequest, completionHandler: (invokeCompletionHandler)?) 
 ```
 
 ## Properties
@@ -37,7 +51,7 @@ public var soapRequest: UPnPSoapRequest
 complete handler
 
 ``` swift
-public var completionHandler: (UPnPActionInvokeDelegate)?
+public var completionHandler: (invokeCompletionHandler)?
 ```
 
 ## Methods

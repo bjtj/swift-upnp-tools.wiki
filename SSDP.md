@@ -6,6 +6,16 @@ SSDP implmentation
 public class SSDP 
 ```
 
+## Nested Type Aliases
+
+### `ssdpHandler`
+
+ssdp ssdp handler
+
+``` swift
+public typealias ssdpHandler = (((String, Int32)?, SSDPHeader?) -> Void)
+```
+
 ## Properties
 
 ### `MCAST_HOST`
@@ -26,12 +36,12 @@ public static var MCAST_PORT = 1900
 
 ## Methods
 
-### `sendMsearch(st:mx:handler:)`
+### `sendMsearch(st:mx:bufferSize:handler:)`
 
 Send m-search
 
 ``` swift
-public static func sendMsearch(st: String, mx: Int, handler: (ssdpHandler)? = nil) 
+public static func sendMsearch(st: String, mx: Int, bufferSize: Int = 4096, handler: (SSDP.ssdpHandler)? = nil) 
 ```
 
 #### Parameters

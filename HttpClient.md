@@ -6,6 +6,16 @@ Simple Http Client
 public class HttpClient 
 ```
 
+## Nested Type Aliases
+
+### `httpClientHandler`
+
+Http Client Handler
+
+``` swift
+public typealias httpClientHandler = (Data?, URLResponse?, Error?) -> Void
+```
+
 ## Initializers
 
 ### `init(url:)`

@@ -6,12 +6,28 @@ SSDP Receiver
 public class SSDPReceiver 
 ```
 
+## Nested Type Aliases
+
+### `ssdpHandler`
+
+SSDP handler
+
+``` swift
+public typealias ssdpHandler = (((hostname:String, port: Int32)?, SSDPHeader?) -> [SSDPHeader]?)
+```
+
+  - Parameter address (hostname, port)
+
+  - Parameter ssdp header
+
+  - Return ssdp headers to reponse
+
 ## Initializers
 
 ### `init?(handler:)`
 
 ``` swift
-public init?(handler: SSDPHeaderHandler? = nil) throws 
+public init?(handler: SSDPReceiver.ssdpHandler? = nil) throws 
 ```
 
 ## Properties
@@ -24,19 +40,11 @@ is running
 public var running: Bool 
 ```
 
-### `handler`
-
-SSDP header handler
-
-``` swift
-public var handler: SSDPHeaderHandler?
-```
-
 ## Methods
 
 ### `run()`
 
-Run server
+Run
 
 ``` swift
 public func run() throws 
@@ -44,7 +52,7 @@ public func run() throws
 
 ### `finish()`
 
-Set finishing flag
+Set finish
 
 ``` swift
 public func finish() 

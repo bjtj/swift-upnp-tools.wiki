@@ -62,7 +62,8 @@
     Xml Tag Helper
   - [UPnPActionArgumentDirection](./UPnPActionArgumentDirection):
     UPnP Action Argument Direction
-  - [UPnPError](./UPnPError)
+  - [UPnPError](./UPnPError):
+    UPnP Error
   - [UPnPNts](./UPnPNts):
     UPnP NTS (Notification Types)
   - [UPnPServiceBuildStatus](./UPnPServiceBuildStatus)
@@ -73,27 +74,6 @@
     UPnP ControlPoint Delegate
   - [UPnPDeviceBuilderDelegate](./UPnPDeviceBuilderDelegate):
     UPnP Device Builder Delegate
-
-# Global Typealiases
-
-  - [httpClientHandler](./httpClientHandler):
-    Http Client Handler
-  - [ssdpHandler](./ssdpHandler)
-  - [SSDPHeaderHandler](./SSDPHeaderHandler):
-    Handler Type
-  - [UPnPActionInvokeDelegate](./UPnPActionInvokeDelegate)
-  - [scpdHandler](./scpdHandler):
-    scpdHandler
-  - [eventSubscribeCompleteHandler](./eventSubscribeCompleteHandler):
-    event subscribe handler
-  - [eventRenewSubscribeCompleteHandler](./eventRenewSubscribeCompleteHandler):
-    event subscribe renew handler
-  - [eventUnsubscribeCompleteHandler](./eventUnsubscribeCompleteHandler):
-    event unsubscribe handler
-  - [notificationHandler](./notificationHandler):
-    event property handler
-  - [scpdBuildCompletionHandler](./scpdBuildCompletionHandler):
-    UPnP Scpd Builder Delegate
 
 # Extensions
 

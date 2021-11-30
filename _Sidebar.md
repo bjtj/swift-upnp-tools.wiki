@@ -47,22 +47,6 @@
 </details>
 
 <details>
-<summary>Global Typealiases</summary>
-
-  - [SSDPHeaderHandler](./SSDPHeaderHandler)
-  - [UPnPActionInvokeDelegate](./UPnPActionInvokeDelegate)
-  - [eventRenewSubscribeCompleteHandler](./eventRenewSubscribeCompleteHandler)
-  - [eventSubscribeCompleteHandler](./eventSubscribeCompleteHandler)
-  - [eventUnsubscribeCompleteHandler](./eventUnsubscribeCompleteHandler)
-  - [httpClientHandler](./httpClientHandler)
-  - [notificationHandler](./notificationHandler)
-  - [scpdBuildCompletionHandler](./scpdBuildCompletionHandler)
-  - [scpdHandler](./scpdHandler)
-  - [ssdpHandler](./ssdpHandler)
-
-</details>
-
-<details>
 <summary>Extensions</summary>
 
   - [DispatchTime](./DispatchTime)
