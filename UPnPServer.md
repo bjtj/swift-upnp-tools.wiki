@@ -20,6 +20,12 @@ public init(httpServerBindHostname: String? = nil, httpServerBindPort: Int = 0)
 
 ## Properties
 
+### `dumpBody`
+
+``` swift
+public var dumpBody: Bool 
+```
+
 ### `hostname`
 
 http server hostname
