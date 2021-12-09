@@ -29,7 +29,7 @@ public typealias subscribeCompletionHandler = (UPnPEventSubscriber?, Error?) -> 
 Renew subscribe completion handler
 
 ``` swift
-public typealias renewSubscribeCompletionHandler = (String, Error?) -> Void
+public typealias renewSubscribeCompletionHandler = (UPnPEventSubscriber?, Error?) -> Void
 ```
 
   - Parameter sid
@@ -41,7 +41,7 @@ public typealias renewSubscribeCompletionHandler = (String, Error?) -> Void
 Unsubscribe completion handler
 
 ``` swift
-public typealias unsubscribeCompletionHandler = (String, Error?) -> Void
+public typealias unsubscribeCompletionHandler = (UPnPEventSubscriber?, Error?) -> Void
 ```
 
   - Parameter sid

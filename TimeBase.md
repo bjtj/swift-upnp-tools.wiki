@@ -30,7 +30,7 @@ public var timeout: UInt64
 
 ### `duration`
 
-Duration
+Duration in Seconds
 
 ``` swift
 public var duration: UInt64 

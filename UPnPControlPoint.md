@@ -40,6 +40,8 @@ public init(httpServerBindHostname: String? = nil, httpServerBindPort: Int = 0)
 
 ### `dumpBody`
 
+set dump body flag for http server
+
 ``` swift
 public var dumpBody: Bool 
 ```
@@ -197,15 +199,7 @@ public func startSsdpReceiver()
 Send M-SEARCH with ST (Service Type) and MX (Max)
 
 ``` swift
-public func sendMsearch(st: String, mx: Int, ssdpHandler: SSDP.ssdpHandler? = nil) 
-```
-
-### `onSSDPHeader(address:ssdpHeader:)`
-
-On SSDP Header is received
-
-``` swift
-@discardableResult public func onSSDPHeader(address: (String, Int32)?, ssdpHeader: SSDPHeader) -> [SSDPHeader]? 
+public func sendMsearch(st: String, mx: Int = 3, ssdpHandler: SSDP.ssdpHandler? = nil) 
 ```
 
 ### `onDeviceBuild(url:device:)`
