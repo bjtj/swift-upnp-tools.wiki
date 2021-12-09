@@ -92,12 +92,22 @@ ssdp receiver
 public var ssdpReceiver : SSDPReceiver?
 ```
 
+### `presentableDevices`
+
+presentable devices
+
+``` swift
+public var presentableDevices: [String:UPnPDevice] 
+```
+
 ### `devices`
 
 devices
+@deprecated use `presentableDevices` instead
 
 ``` swift
-public var devices 
+@available(*, deprecated, renamed: "presentableDevices")
+    public var devices: [String:UPnPDevice] 
 ```
 
 ## Methods

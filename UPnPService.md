@@ -36,12 +36,12 @@ UPnP Scpd
 public var scpd: UPnPScpd?
 ```
 
-### `buildStatus`
+### `status`
 
 build status
 
 ``` swift
-public var buildStatus: UPnPServiceBuildStatus
+public var status: Status
 ```
 
 ### `error`

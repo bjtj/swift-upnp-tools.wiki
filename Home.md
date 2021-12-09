@@ -62,11 +62,12 @@
     Xml Tag Helper
   - [UPnPActionArgumentDirection](./UPnPActionArgumentDirection):
     UPnP Action Argument Direction
+  - [UPnPDevice.Status](./UPnPDevice_Status)
   - [UPnPError](./UPnPError):
     UPnP Error
   - [UPnPNts](./UPnPNts):
     UPnP NTS (Notification Types)
-  - [UPnPServiceBuildStatus](./UPnPServiceBuildStatus)
+  - [UPnPService.Status](./UPnPService_Status)
 
 # Protocols
 

@@ -20,6 +20,14 @@ override public init(timeout: UInt64 = 1800)
 
 ## Properties
 
+### `status`
+
+status
+
+``` swift
+public var status: Status = .unknown
+```
+
 ### `parent`
 
 parent device
@@ -106,6 +114,22 @@ all services
 
 ``` swift
 public var allServices: [UPnPService] 
+```
+
+### `buildingServiceCount`
+
+building service count
+
+``` swift
+public var buildingServiceCount: Int = 0
+```
+
+### `buildingServiceErrorCount`
+
+building service error count
+
+``` swift
+public var buildingServiceErrorCount: Int = 0
 ```
 
 ### `xmlDocument`
