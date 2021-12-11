@@ -12,6 +12,12 @@ public class UPnPControlPoint : UPnPDeviceBuilderDelegate, HttpRequestHandler
 
 ## Nested Type Aliases
 
+### `monitoringHandler`
+
+``` swift
+public typealias monitoringHandler = ((UPnPControlPoint, String?, Component, ComponentStatus) -> Void)
+```
+
 ### `scpdHandler`
 
 scpdHandler
@@ -113,6 +119,14 @@ devices
 ```
 
 ## Methods
+
+### `monitor(name:handler:)`
+
+set monitoring handler
+
+``` swift
+public func monitor(name: String, handler: monitoringHandler?) 
+```
 
 ### `run()`
 

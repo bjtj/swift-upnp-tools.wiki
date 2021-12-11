@@ -10,6 +10,24 @@ public class UPnPServer : HttpRequestHandler
 
 `HttpRequestHandler`
 
+## Nested Type Aliases
+
+### `monitoringHandler`
+
+Monitoring Handler Type
+
+``` swift
+public typealias monitoringHandler = ((UPnPServer, String?, Component, ComponentStatus) -> Void)
+```
+
+### `actionHandler`
+
+Action Request Handler
+
+``` swift
+public typealias actionHandler = ((UPnPService, UPnPSoapRequest) throws -> OrderedProperties?)
+```
+
 ## Initializers
 
 ### `init(httpServerBindHostname:httpServerBindPort:)`
@@ -21,6 +39,8 @@ public init(httpServerBindHostname: String? = nil, httpServerBindPort: Int = 0)
 ## Properties
 
 ### `dumpBody`
+
+Dump http request body
 
 ``` swift
 public var dumpBody: Bool 
@@ -75,6 +95,14 @@ public var subscriptions
 ```
 
 ## Methods
+
+### `monitor(name:handler:)`
+
+Set Monitor
+
+``` swift
+public func monitor(name: String?, handler: monitoringHandler?) 
+```
 
 ### `registerDevice(device:)`
 
@@ -143,7 +171,7 @@ public class func notifyByebye(usn: UPnPUsn)
 On Action Request
 
 ``` swift
-public func onActionRequest(handler: ((UPnPService, UPnPSoapRequest) -> OrderedProperties?)?) 
+public func onActionRequest(handler: actionHandler?) 
 ```
 
 ### `run()`

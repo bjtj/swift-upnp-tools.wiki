@@ -8,6 +8,14 @@ public class SSDPReceiver
 
 ## Nested Type Aliases
 
+### `monitoringHandler`
+
+monitoring handler
+
+``` swift
+public typealias monitoringHandler = ((String?, Status) -> Void)
+```
+
 ### `ssdpHandler`
 
 SSDP handler
@@ -16,11 +24,12 @@ SSDP handler
 public typealias ssdpHandler = (((hostname:String, port: Int32)?, SSDPHeader?) -> [SSDPHeader]?)
 ```
 
-  - Parameter address (hostname, port)
-
-  - Parameter ssdp header
-
   - Return ssdp headers to reponse
+
+#### Parameters
+
+  - hostname: address (hostname, port)
+  - port: ssdp header
 
 ## Initializers
 
@@ -41,6 +50,14 @@ public var running: Bool
 ```
 
 ## Methods
+
+### `monitor(name:handler:)`
+
+set monitor
+
+``` swift
+public func monitor(name: String?, handler: monitoringHandler?) 
+```
 
 ### `run()`
 

@@ -53,7 +53,7 @@ public typealias unsubscribeCompletionHandler = (UPnPEventSubscriber?, Error?) -
 Notification handler
 
 ``` swift
-public typealias eventNotificationHandler = (UPnPEventSubscriber?, UPnPEventProperties?, Error?) -> Void
+public typealias eventNotificationHandler = (UPnPEventSubscriber?, UPnPEventProperties?, Error?) throws -> Void
 ```
 
   - Parameter subscriber
@@ -159,5 +159,5 @@ public func onNotification(notificationHandler: eventNotificationHandler?)
 handle notification
 
 ``` swift
-public func handleNotification(properties: UPnPEventProperties?, error: Error?) 
+public func handleNotification(properties: UPnPEventProperties?, error: Error?) throws 
 ```

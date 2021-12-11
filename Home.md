@@ -62,14 +62,23 @@
     Ordered Properties
   - [XmlTag](./XmlTag):
     Xml Tag Helper
+  - [SSDPReceiver.Status](./SSDPReceiver_Status):
+    status
   - [UPnPActionArgumentDirection](./UPnPActionArgumentDirection):
     UPnP Action Argument Direction
+  - [UPnPControlPoint.Component](./UPnPControlPoint_Component)
+  - [UPnPControlPoint.ComponentStatus](./UPnPControlPoint_ComponentStatus):
+    Component Status
   - [UPnPDevice.Status](./UPnPDevice_Status):
     Device Status
   - [UPnPError](./UPnPError):
     UPnP Error
   - [UPnPNts](./UPnPNts):
     UPnP NTS (Notification Types)
+  - [UPnPServer.Component](./UPnPServer_Component):
+    Component
+  - [UPnPServer.ComponentStatus](./UPnPServer_ComponentStatus):
+    Component Status
   - [UPnPService.Status](./UPnPService_Status)
 
 # Protocols

@@ -18,13 +18,13 @@ case idle, progress, failed, completed
 case idle, progress, failed, completed
 ```
 
-### `idle`
+### `completed`
 
 ``` swift
 case idle, progress, failed, completed
 ```
 
-### `completed`
+### `idle`
 
 ``` swift
 case idle, progress, failed, completed

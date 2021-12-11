@@ -8,25 +8,25 @@ public enum Status
 
 ## Enumeration Cases
 
-### `completed`
-
-``` swift
-case unknown, recognized, building, incompleted, completed
-```
-
 ### `building`
 
 ``` swift
 case unknown, recognized, building, incompleted, completed
 ```
 
-### `unknown`
+### `incompleted`
 
 ``` swift
 case unknown, recognized, building, incompleted, completed
 ```
 
-### `incompleted`
+### `completed`
+
+``` swift
+case unknown, recognized, building, incompleted, completed
+```
+
+### `unknown`
 
 ``` swift
 case unknown, recognized, building, incompleted, completed
