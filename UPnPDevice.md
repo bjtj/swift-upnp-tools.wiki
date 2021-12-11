@@ -22,7 +22,7 @@ override public init(timeout: UInt64 = 1800)
 
 ### `status`
 
-status
+Status
 
 ``` swift
 public var status: Status = .unknown
@@ -30,7 +30,7 @@ public var status: Status = .unknown
 
 ### `parent`
 
-parent device
+Parent Device
 
 ``` swift
 public var parent: UPnPDevice?
@@ -38,7 +38,7 @@ public var parent: UPnPDevice?
 
 ### `baseUrl`
 
-base url
+Base Url
 
 ``` swift
 public var baseUrl: URL?
@@ -46,7 +46,7 @@ public var baseUrl: URL?
 
 ### `services`
 
-services
+Services
 
 ``` swift
 public var services 
@@ -54,15 +54,23 @@ public var services
 
 ### `embeddedDevices`
 
-embedded devices
+Embedded Devices
 
 ``` swift
 public var embeddedDevices 
 ```
 
+### `icons`
+
+Icons
+
+``` swift
+public var icons 
+```
+
 ### `udn`
 
-udn
+UDN
 
 ``` swift
 public var udn: String? 
@@ -70,7 +78,7 @@ public var udn: String?
 
 ### `friendlyName`
 
-friendly name
+Friendly Name
 
 ``` swift
 public var friendlyName: String? 
@@ -78,7 +86,7 @@ public var friendlyName: String?
 
 ### `deviceType`
 
-device type
+Device Type
 
 ``` swift
 public var deviceType: String? 
@@ -86,7 +94,7 @@ public var deviceType: String?
 
 ### `rootDevice`
 
-get root device
+Get Root Device
 
 ``` swift
 public var rootDevice: UPnPDevice 
@@ -94,7 +102,7 @@ public var rootDevice: UPnPDevice
 
 ### `isRootDevice`
 
-test if it is root device
+Test if it is root device
 
 ``` swift
 public var isRootDevice: Bool 
@@ -102,7 +110,7 @@ public var isRootDevice: Bool
 
 ### `allServiceTypes`
 
-get all service types
+Get all service types
 
 ``` swift
 public var allServiceTypes: [UPnPUsn]? 
@@ -110,7 +118,7 @@ public var allServiceTypes: [UPnPUsn]?
 
 ### `allServices`
 
-all services
+All services
 
 ``` swift
 public var allServices: [UPnPService] 
@@ -118,7 +126,7 @@ public var allServices: [UPnPService]
 
 ### `buildingServiceCount`
 
-building service count
+Building service count
 
 ``` swift
 public var buildingServiceCount: Int = 0
@@ -126,7 +134,7 @@ public var buildingServiceCount: Int = 0
 
 ### `buildingServiceErrorCount`
 
-building service error count
+Building service error count
 
 ``` swift
 public var buildingServiceErrorCount: Int = 0
@@ -134,7 +142,7 @@ public var buildingServiceErrorCount: Int = 0
 
 ### `xmlDocument`
 
-get xml document
+Get xml document
 
 ``` swift
 public var xmlDocument: String 
@@ -150,7 +158,7 @@ public var description: String
 
 ### `getDevice(type:)`
 
-get device with type
+Get device with type
 
 ``` swift
 public func getDevice(type: String) -> UPnPDevice? 
@@ -158,7 +166,7 @@ public func getDevice(type: String) -> UPnPDevice?
 
 ### `getService(type:)`
 
-get service with type
+Get service with type
 
 ``` swift
 public func getService(type: String) -> UPnPService? 
@@ -166,7 +174,7 @@ public func getService(type: String) -> UPnPService?
 
 ### `getService(withScpdUrl:)`
 
-get service with scpd url
+Get service with scpd url
 
 ``` swift
 public func getService(withScpdUrl scpdUrl: String) -> UPnPService? 
@@ -174,7 +182,7 @@ public func getService(withScpdUrl scpdUrl: String) -> UPnPService?
 
 ### `getService(withControlUrl:)`
 
-get service with control url
+Get service with control url
 
 ``` swift
 public func getService(withControlUrl controlUrl: String) -> UPnPService? 
@@ -182,7 +190,7 @@ public func getService(withControlUrl controlUrl: String) -> UPnPService?
 
 ### `getService(withEventSubUrl:)`
 
-get service with event sub url
+Get service with event sub url
 
 ``` swift
 public func getService(withEventSubUrl eventSubUrl: String) -> UPnPService? 
@@ -190,7 +198,7 @@ public func getService(withEventSubUrl eventSubUrl: String) -> UPnPService?
 
 ### `addEmbeddedDevice(device:)`
 
-add embedded device
+Add embedded device
 
 ``` swift
 public func addEmbeddedDevice(device: UPnPDevice) 
@@ -198,7 +206,7 @@ public func addEmbeddedDevice(device: UPnPDevice)
 
 ### `removeEmbeddedDevice(at:)`
 
-remove embedded device with index
+Remove embedded device with index
 
 ``` swift
 public func removeEmbeddedDevice(at: Int) 
@@ -206,7 +214,7 @@ public func removeEmbeddedDevice(at: Int)
 
 ### `addService(service:)`
 
-add service
+Add service
 
 ``` swift
 public func addService(service: UPnPService) 
@@ -214,7 +222,7 @@ public func addService(service: UPnPService)
 
 ### `removeService(at:)`
 
-remove service with index
+Remove service with index
 
 ``` swift
 public func removeService(at: Int) 
@@ -222,7 +230,7 @@ public func removeService(at: Int)
 
 ### `removeService(serviceType:)`
 
-remove service with type
+Remove service with type
 
 ``` swift
 public func removeService(serviceType: String) 
@@ -230,7 +238,7 @@ public func removeService(serviceType: String)
 
 ### `read(xmlString:)`
 
-read from xml string
+Read from xml string
 
 ``` swift
 public static func read(xmlString: String) -> UPnPDevice? 
@@ -238,7 +246,7 @@ public static func read(xmlString: String) -> UPnPDevice?
 
 ### `read(xmlElement:)`
 
-read from xml element
+Read from xml element
 
 ``` swift
 public static func read(xmlElement: XmlElement) -> UPnPDevice 

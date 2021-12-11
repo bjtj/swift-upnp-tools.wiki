@@ -23,3 +23,9 @@ fields
 ``` swift
 public var fields: [KeyValuePair] = []
 ```
+
+### `keys`
+
+``` swift
+public var keys: [String] 
+```

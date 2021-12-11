@@ -3,12 +3,12 @@
 UPnP Event Properties
 
 ``` swift
-public class UPnPEventProperties: OrderedProperties 
+public class UPnPEventProperties: UPnPModel 
 ```
 
 ## Inheritance
 
-[`OrderedProperties`](./OrderedProperties)
+[`UPnPModel`](./UPnPModel)
 
 ## Initializers
 

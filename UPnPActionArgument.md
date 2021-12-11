@@ -44,6 +44,14 @@ public var description: String
 
 ## Methods
 
+### `read(xmlString:)`
+
+read from xml string
+
+``` swift
+public static func read(xmlString: String) -> UPnPActionArgument? 
+```
+
 ### `read(xmlElement:)`
 
 read from xml element

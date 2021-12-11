@@ -21,3 +21,9 @@ public init()
 ``` swift
 public var fields 
 ```
+
+### `keys`
+
+``` swift
+public var keys: [String] 
+```

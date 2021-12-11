@@ -3,12 +3,12 @@
 UPnP Soap Request
 
 ``` swift
-public class UPnPSoapRequest : OrderedProperties 
+public class UPnPSoapRequest : UPnPModel 
 ```
 
 ## Inheritance
 
-[`OrderedProperties`](./OrderedProperties)
+[`UPnPModel`](./UPnPModel)
 
 ## Initializers
 

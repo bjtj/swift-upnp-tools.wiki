@@ -84,7 +84,17 @@ USN
 public var usn: UPnPUsn? 
 ```
 
+### `location`
+
+Location
+
+``` swift
+public var location: String? 
+```
+
 ### `description`
+
+Description
 
 ``` swift
 public var description: String 

@@ -3,12 +3,12 @@
 UPnP Soap Response
 
 ``` swift
-public class UPnPSoapResponse : OrderedProperties 
+public class UPnPSoapResponse : UPnPModel 
 ```
 
 ## Inheritance
 
-[`OrderedProperties`](./OrderedProperties)
+[`UPnPModel`](./UPnPModel)
 
 ## Initializers
 

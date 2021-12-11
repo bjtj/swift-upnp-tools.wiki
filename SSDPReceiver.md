@@ -24,10 +24,10 @@ public typealias ssdpHandler = (((hostname:String, port: Int32)?, SSDPHeader?) -
 
 ## Initializers
 
-### `init?(handler:)`
+### `init(handler:)`
 
 ``` swift
-public init?(handler: SSDPReceiver.ssdpHandler? = nil) throws 
+public init(handler: SSDPReceiver.ssdpHandler? = nil) throws 
 ```
 
 ## Properties

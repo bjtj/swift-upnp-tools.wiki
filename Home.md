@@ -62,7 +62,8 @@
     Xml Tag Helper
   - [UPnPActionArgumentDirection](./UPnPActionArgumentDirection):
     UPnP Action Argument Direction
-  - [UPnPDevice.Status](./UPnPDevice_Status)
+  - [UPnPDevice.Status](./UPnPDevice_Status):
+    Device Status
   - [UPnPError](./UPnPError):
     UPnP Error
   - [UPnPNts](./UPnPNts):
