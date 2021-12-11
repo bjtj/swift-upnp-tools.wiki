@@ -30,6 +30,8 @@
     UPnP Event Subscriber
   - [UPnPEventSubscription](./UPnPEventSubscription):
     UPnP Event Subscription Model
+  - [UPnPIcon](./UPnPIcon):
+    UPnP Icon (Model)
   - [UPnPModel](./UPnPModel):
     UPnP Model (Base class)
   - [UPnPTimeBasedModel](./UPnPTimeBasedModel):

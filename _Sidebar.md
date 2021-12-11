@@ -22,6 +22,7 @@
   - [UPnPEventProperties](./UPnPEventProperties)
   - [UPnPEventSubscriber](./UPnPEventSubscriber)
   - [UPnPEventSubscription](./UPnPEventSubscription)
+  - [UPnPIcon](./UPnPIcon)
   - [UPnPModel](./UPnPModel)
   - [UPnPNts](./UPnPNts)
   - [UPnPScpd](./UPnPScpd)
