@@ -24,6 +24,7 @@
   - [UPnPError](./UPnPError)
   - [UPnPEventProperties](./UPnPEventProperties)
   - [UPnPEventSubscriber](./UPnPEventSubscriber)
+  - [UPnPEventSubscriber.Status](./UPnPEventSubscriber.Status)
   - [UPnPEventSubscription](./UPnPEventSubscription)
   - [UPnPIcon](./UPnPIcon)
   - [UPnPModel](./UPnPModel)

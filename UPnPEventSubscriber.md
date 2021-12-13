@@ -72,6 +72,14 @@ public init?(udn: String, service: UPnPService, callbackUrls: [URL], timeout: UI
 
 ## Properties
 
+### `status`
+
+Event Subscribe Status
+
+``` swift
+public var status: Status = .idle
+```
+
 ### `error`
 
 error

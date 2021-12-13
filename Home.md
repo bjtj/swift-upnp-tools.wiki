@@ -73,13 +73,16 @@
     Device Status
   - [UPnPError](./UPnPError):
     UPnP Error
+  - [UPnPEventSubscriber.Status](./UPnPEventSubscriber_Status):
+    Event Subscriber Status
   - [UPnPNts](./UPnPNts):
     UPnP NTS (Notification Types)
   - [UPnPServer.Component](./UPnPServer_Component):
     Component
   - [UPnPServer.ComponentStatus](./UPnPServer_ComponentStatus):
     Component Status
-  - [UPnPService.Status](./UPnPService_Status)
+  - [UPnPService.Status](./UPnPService_Status):
+    Service Building Status
 
 # Protocols
 
