@@ -78,12 +78,20 @@ ssdp receiver
 public var ssdpReceiver: SSDPReceiver?
 ```
 
-### `devices`
+### `activeDevices`
 
-upnp devices
+active device list
 
 ``` swift
-public var devices 
+public var activeDevices: [UPnPDevice] 
+```
+
+### `allDevices`
+
+all devices
+
+``` swift
+public var allDevices: [UPnPDevice] 
 ```
 
 ### `subscriptions`
@@ -136,10 +144,36 @@ Activate device with UDN
 public func activate(udn: String) 
 ```
 
-### `activate(device:location:)`
+### `activate(device:)`
+
+Activate device
 
 ``` swift
-public class func activate(device: UPnPDevice, location: String) 
+public func activate(device: UPnPDevice) 
+```
+
+### `announceDeviceAlive(device:)`
+
+Announce device alive
+
+``` swift
+public func announceDeviceAlive(device: UPnPDevice) 
+```
+
+### `announceDeviceAlive(device:location:)`
+
+Announce deivce alive
+
+``` swift
+public class func announceDeviceAlive(device: UPnPDevice, location: String) 
+```
+
+### `notifyAlive(usn:location:)`
+
+Notify alive
+
+``` swift
+public class func notifyAlive(usn: UPnPUsn, location: String) 
 ```
 
 ### `deactivate(udn:)`
@@ -152,10 +186,26 @@ public func deactivate(udn: String)
 
 ### `deactivate(device:)`
 
-Deactivate device with device
+Deactivate device
 
 ``` swift
-public class func deactivate(device: UPnPDevice) 
+public func deactivate(device: UPnPDevice) 
+```
+
+### `announceDeviceByeBye(device:)`
+
+Announce device byebye
+
+``` swift
+public func announceDeviceByeBye(device: UPnPDevice) 
+```
+
+### `announceDeviceByeBye(device:)`
+
+Announce device byebye
+
+``` swift
+public class func announceDeviceByeBye(device: UPnPDevice) 
 ```
 
 ### `notifyByebye(usn:)`
