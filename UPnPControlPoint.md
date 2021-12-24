@@ -208,12 +208,12 @@ Start SSDP Receiver
 public func startSsdpReceiver() 
 ```
 
-### `sendMsearch(st:mx:ssdpHandler:)`
+### `sendMsearch(st:mx:ssdpHandler:completionHandler:)`
 
 Send M-SEARCH with ST (Service Type) and MX (Max)
 
 ``` swift
-public func sendMsearch(st: String, mx: Int = 3, ssdpHandler: SSDP.ssdpHandler? = nil) 
+public func sendMsearch(st: String, mx: Int = 3, ssdpHandler: SSDP.ssdpHandler? = nil, completionHandler: (() -> Void)? = nil) 
 ```
 
 ### `onDeviceBuild(url:device:)`
