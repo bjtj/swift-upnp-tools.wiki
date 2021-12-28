@@ -241,7 +241,7 @@ public func removeService(serviceType: String)
 Read from xml string
 
 ``` swift
-public static func read(xmlString: String) -> UPnPDevice? 
+public static func read(xmlString: String) throws -> UPnPDevice? 
 ```
 
 ### `read(xmlElement:)`

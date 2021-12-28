@@ -57,5 +57,5 @@ public var description: String
 read from xml string
 
 ``` swift
-public static func read(xmlString: String) -> UPnPSoapResponse? 
+public static func read(xmlString: String) throws -> UPnPSoapResponse? 
 ```

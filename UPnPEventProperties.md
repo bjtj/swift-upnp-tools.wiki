@@ -47,5 +47,5 @@ public var description: String
 read from xml string
 
 ``` swift
-public static func read(xmlString: String) -> UPnPEventProperties? 
+public static func read(xmlString: String) throws -> UPnPEventProperties? 
 ```

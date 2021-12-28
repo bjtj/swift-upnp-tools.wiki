@@ -89,7 +89,7 @@ public func getStateVariable(name: String) -> UPnPStateVariable?
 Read scpd from xml string
 
 ``` swift
-public static func read(xmlString: String) -> UPnPScpd? 
+public static func read(xmlString: String) throws -> UPnPScpd? 
 ```
 
 ### `readActionList(xmlElement:)`

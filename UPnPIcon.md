@@ -89,7 +89,7 @@ public var description: String
 read from xml string
 
 ``` swift
-public static func read(xmlString: String) -> UPnPIcon? 
+public static func read(xmlString: String) throws -> UPnPIcon? 
 ```
 
 ### `read(xmlElement:)`

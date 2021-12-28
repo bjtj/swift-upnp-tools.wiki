@@ -55,7 +55,7 @@ public func getArgument(name: String) -> UPnPActionArgument?
 ### `read(xmlString:)`
 
 ``` swift
-public static func read(xmlString: String) -> UPnPAction? 
+public static func read(xmlString: String) throws -> UPnPAction? 
 ```
 
 ### `read(xmlElement:)`
