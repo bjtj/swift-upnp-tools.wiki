@@ -6,13 +6,13 @@ public enum Component
 
 ## Enumeration Cases
 
-### `ssdpreceiver`
+### `httpserver`
 
 ``` swift
 case httpserver, ssdpreceiver
 ```
 
-### `httpserver`
+### `ssdpreceiver`
 
 ``` swift
 case httpserver, ssdpreceiver

@@ -8,19 +8,19 @@ public enum Status
 
 ## Enumeration Cases
 
-### `subscribed`
-
-``` swift
-case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
-```
-
 ### `unsubscribed`
 
 ``` swift
 case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
 ```
 
-### `unsubscribing`
+### `subscribed`
+
+``` swift
+case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
+```
+
+### `subscribing`
 
 ``` swift
 case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
@@ -32,7 +32,7 @@ case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
 case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
 ```
 
-### `subscribing`
+### `unsubscribing`
 
 ``` swift
 case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
