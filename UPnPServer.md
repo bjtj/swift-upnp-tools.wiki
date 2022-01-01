@@ -28,6 +28,14 @@ Action Request Handler
 public typealias actionHandler = ((UPnPService, UPnPSoapRequest) throws -> OrderedProperties?)
 ```
 
+### `sendPropertyHandler`
+
+Send Event Property Handler
+
+``` swift
+public typealias sendPropertyHandler = ((UPnPEventSubscription, Error?) -> Void)
+```
+
 ## Initializers
 
 ### `init(httpServerBindHostname:httpServerBindPort:)`
@@ -268,20 +276,20 @@ Stop UPnP Server
 public func finish() 
 ```
 
-### `onSSDPHeader(address:ssdpHeader:)`
+### `onSSDPHeader(_:_:_:)`
 
 On SSDP Header with address, SSDP Header
 
 ``` swift
-public func onSSDPHeader(address: (hostname: String, port: Int32)?, ssdpHeader: SSDPHeader?) -> [SSDPHeader]? 
+public func onSSDPHeader(_ address: (hostname: String, port: Int32)?, _ ssdpHeader: SSDPHeader?, _ error: Error?) -> [SSDPHeader]? 
 ```
 
-### `setProperty(udn:serviceId:properties:)`
+### `setProperty(udn:serviceId:properties:completionHandler:)`
 
 Set Property with Service and properties
 
 ``` swift
-public func setProperty(udn: String, serviceId: String, properties: [String:String]) 
+public func setProperty(udn: String, serviceId: String, properties: [String:String], completionHandler: sendPropertyHandler? = nil) 
 ```
 
 ### `getEventSubscriptions(udn:serviceId:)`
@@ -292,10 +300,10 @@ Get Event Subcscriptions with service
 public func getEventSubscriptions(udn: String, serviceId: String) -> [UPnPEventSubscription] 
 ```
 
-### `sendEventProperties(subscription:properties:)`
+### `sendEventProperties(subscription:properties:completionHandler:)`
 
 Send Event Properties with Subscription and properties
 
 ``` swift
-public func sendEventProperties(subscription: UPnPEventSubscription, properties: UPnPEventProperties) 
+public func sendEventProperties(subscription: UPnPEventSubscription, properties: UPnPEventProperties, completionHandler: sendPropertyHandler? = nil) 
 ```

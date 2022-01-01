@@ -36,10 +36,10 @@ public typealias scpdHandler = ((UPnPDevice?, UPnPService?, UPnPScpd?, Error?) -
 
 ## Initializers
 
-### `init(httpServerBindHostname:httpServerBindPort:)`
+### `init(httpServerBindHostname:httpServerBindPort:delegate:)`
 
 ``` swift
-public init(httpServerBindHostname: String? = nil, httpServerBindPort: Int = 0) 
+public init(httpServerBindHostname: String? = nil, httpServerBindPort: Int = 0, delegate: UPnPControlPointDelegate? = nil) 
 ```
 
 ## Properties
@@ -213,7 +213,7 @@ public func startSsdpReceiver()
 Send M-SEARCH with ST (Service Type) and MX (Max)
 
 ``` swift
-public func sendMsearch(st: String, mx: Int = 3, ssdpHandler: SSDP.ssdpHandler? = nil, completionHandler: (() -> Void)? = nil) 
+public func sendMsearch(st: String, mx: Int = 3, ssdpHandler: SSDPReceiver.ssdpHandler? = nil, completionHandler: (() -> Void)? = nil) 
 ```
 
 ### `onDeviceBuild(url:device:)`

@@ -21,7 +21,7 @@ public typealias monitoringHandler = ((String?, Status) -> Void)
 SSDP handler
 
 ``` swift
-public typealias ssdpHandler = (((hostname:String, port: Int32)?, SSDPHeader?) -> [SSDPHeader]?)
+public typealias ssdpHandler = (((hostname:String, port: Int32)?, SSDPHeader?, Error?) -> [SSDPHeader]?)
 ```
 
   - Return ssdp headers to reponse
@@ -30,6 +30,7 @@ public typealias ssdpHandler = (((hostname:String, port: Int32)?, SSDPHeader?) -
 
   - hostname: address (hostname, port)
   - port: ssdp header
+  - error: error
 
 ## Initializers
 
