@@ -285,7 +285,7 @@ public func invoke(service: UPnPService, actionName: String, fields: OrderedProp
 Subscribe with service
 
 ``` swift
-@discardableResult public func subscribe(udn: String, service: UPnPService, completionHandler: (UPnPEventSubscriber.subscribeCompletionHandler)? = nil) -> UPnPEventSubscriber? 
+@discardableResult public func subscribe(udn: String, service: UPnPService, completionHandler: (UPnPEventSubscriber.subscribeCompletionHandler)? = nil) throws -> UPnPEventSubscriber? 
 ```
 
 ### `unsubscribe(sid:completionHandler:)`
@@ -318,6 +318,14 @@ Get Event Subscribers for UDN
 
 ``` swift
 public func getEventSubscribers(forUdn udn: String) -> [UPnPEventSubscriber] 
+```
+
+### `getEventSubscribers(service:)`
+
+Get Event Subscribers with service
+
+``` swift
+public func getEventSubscribers(service: UPnPService) -> [UPnPEventSubscriber]? 
 ```
 
 ### `getEventSubscribers(forUdn:forServiceId:)`

@@ -39,3 +39,19 @@ Handle event property
 ``` swift
 func eventPropperties(subscriber: UPnPEventSubscriber?, properties: UPnPEventProperties?, error: Error?) throws
 ```
+
+### subscription(added:​)
+
+subscription changed
+
+``` swift
+func subscription(added subscriber: UPnPEventSubscriber)
+```
+
+### subscription(removed:​)
+
+subscription changed
+
+``` swift
+func subscription(removed subscriber: UPnPEventSubscriber)
+```
