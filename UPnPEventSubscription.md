@@ -3,7 +3,7 @@
 UPnP Event Subscription Model
 
 ``` swift
-public class UPnPEventSubscription : TimeBase
+public class UPnPEventSubscription : TimeBase 
 ```
 
 ## Inheritance

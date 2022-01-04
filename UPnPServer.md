@@ -184,6 +184,30 @@ Notify alive
 public class func notifyAlive(usn: UPnPUsn, location: String) 
 ```
 
+### `announceDeviceUpdate(device:)`
+
+Announce device update
+
+``` swift
+public func announceDeviceUpdate(device: UPnPDevice) 
+```
+
+### `announceDeviceUpdate(device:location:)`
+
+Announce deivce update
+
+``` swift
+public class func announceDeviceUpdate(device: UPnPDevice, location: String) 
+```
+
+### `notifyUpdate(usn:location:)`
+
+Notify update
+
+``` swift
+public class func notifyUpdate(usn: UPnPUsn, location: String) 
+```
+
 ### `deactivate(udn:)`
 
 Deactivate device with UDN
@@ -237,7 +261,7 @@ public func onActionRequest(handler: actionHandler?)
 Start UPnP Server
 
 ``` swift
-public func run() 
+public func run() throws 
 ```
 
 ### `startHttpServer()`
