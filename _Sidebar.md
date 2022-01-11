@@ -18,6 +18,8 @@
   - [UPnPControlPoint](./UPnPControlPoint)
   - [UPnPControlPoint.Component](./UPnPControlPoint.Component)
   - [UPnPControlPoint.ComponentStatus](./UPnPControlPoint.ComponentStatus)
+  - [UPnPControlPoint.ResumeBehavior](./UPnPControlPoint.ResumeBehavior)
+  - [UPnPControlPoint.SuspendBehavior](./UPnPControlPoint.SuspendBehavior)
   - [UPnPDevice](./UPnPDevice)
   - [UPnPDevice.Status](./UPnPDevice.Status)
   - [UPnPDeviceBuilder](./UPnPDeviceBuilder)

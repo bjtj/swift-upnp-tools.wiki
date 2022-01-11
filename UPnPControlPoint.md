@@ -118,7 +118,71 @@ devices
     public var devices: [String:UPnPDevice] 
 ```
 
+### `delegate`
+
+delegate
+
+``` swift
+public var delegate: UPnPControlPointDelegate?
+```
+
 ## Methods
+
+### `on(subscribe:)`
+
+on subscribe
+
+``` swift
+public func on(subscribe handler: UPnPEventSubscriber.subscribeCompletionHandler?) 
+```
+
+### `on(renewSubscribe:)`
+
+on renew subscribe
+
+``` swift
+public func on(renewSubscribe handler: UPnPEventSubscriber.renewSubscribeCompletionHandler?) 
+```
+
+### `on(unsubscribe:)`
+
+on unsubscribe
+
+``` swift
+public func on(unsubscribe handler: UPnPEventSubscriber.unsubscribeCompletionHandler?) 
+```
+
+### `on(scpd:)`
+
+on scpd
+
+``` swift
+public func on(scpd handler: scpdHandler?) 
+```
+
+### `on(eventProperties:)`
+
+on event properties
+
+``` swift
+public func on(eventProperties handler: UPnPEventSubscriber.eventNotificationHandler?) 
+```
+
+### `on(addDevice:)`
+
+on add device
+
+``` swift
+public func on(addDevice handler: ((UPnPDevice) -> Void)?) 
+```
+
+### `on(removeDevice:)`
+
+on remove device
+
+``` swift
+public func on(removeDevice handler: ((UPnPDevice) -> Void)?) 
+```
 
 ### `monitor(name:handler:)`
 
@@ -144,20 +208,20 @@ Stop UPnP Control Point
 public func finish() 
 ```
 
-### `suspend()`
+### `suspend(_:)`
 
 suspend
 
 ``` swift
-public func suspend() 
+public func suspend(_ behavior: SuspendBehavior = .unsubscribe) 
 ```
 
-### `resume()`
+### `resume(_:)`
 
 resume
 
 ``` swift
-public func resume() throws 
+public func resume(_ behavior: ResumeBehavior = .resubscribe) throws 
 ```
 
 ### `getDevice(udn:)`
@@ -173,7 +237,8 @@ public func getDevice(udn: String) -> UPnPDevice?
 add notification handler
 
 ``` swift
-public func addNotificationHandler(notificationHandler: UPnPEventSubscriber.eventNotificationHandler?) 
+@available(*, deprecated, renamed: "on(eventProperties:)")
+    public func addNotificationHandler(notificationHandler: UPnPEventSubscriber.eventNotificationHandler?) 
 ```
 
 ### `startHttpServer(readyHandler:)`
@@ -237,7 +302,8 @@ public func onDeviceBuildError(error: String?)
 Add Handler:​ On Device Added
 
 ``` swift
-public func onDeviceAdded(handler: ((UPnPDevice) -> Void)?) 
+@available(*, deprecated, renamed: "on(addDevice:)")
+    public func onDeviceAdded(handler: ((UPnPDevice) -> Void)?) 
 ```
 
 ### `onDeviceRemoved(handler:)`
@@ -245,7 +311,8 @@ public func onDeviceAdded(handler: ((UPnPDevice) -> Void)?)
 Add Handler:​ On Device Removed
 
 ``` swift
-public func onDeviceRemoved(handler: ((UPnPDevice) -> Void)?) 
+@available(*, deprecated, renamed: "on(removeDevice:)")
+    public func onDeviceRemoved(handler: ((UPnPDevice) -> Void)?) 
 ```
 
 ### `addDevice(device:)`
@@ -280,12 +347,12 @@ Invoke with Service and action, properties, completionHandler (Optional)
 public func invoke(service: UPnPService, actionName: String, fields: OrderedProperties, completionHandler: (UPnPActionInvoke.invokeCompletionHandler)?) 
 ```
 
-### `subscribe(udn:service:completionHandler:)`
+### `subscribe(udn:service:notificationHandler:completionHandler:)`
 
 Subscribe with service
 
 ``` swift
-@discardableResult public func subscribe(udn: String, service: UPnPService, completionHandler: (UPnPEventSubscriber.subscribeCompletionHandler)? = nil) throws -> UPnPEventSubscriber? 
+@discardableResult public func subscribe(udn: String, service: UPnPService, notificationHandler: UPnPEventSubscriber.eventNotificationHandler? = nil, completionHandler: UPnPEventSubscriber.subscribeCompletionHandler? = nil) throws -> UPnPEventSubscriber? 
 ```
 
 ### `unsubscribe(sid:completionHandler:)`

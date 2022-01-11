@@ -1,5 +1,7 @@
 # UPnPControlPoint.Component
 
+ControlPoint Components
+
 ``` swift
 public enum Component 
 ```

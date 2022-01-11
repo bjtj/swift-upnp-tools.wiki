@@ -66,7 +66,10 @@
     status
   - [UPnPActionArgumentDirection](./UPnPActionArgumentDirection):
     UPnP Action Argument Direction
-  - [UPnPControlPoint.Component](./UPnPControlPoint_Component)
+  - [UPnPControlPoint.SuspendBehavior](./UPnPControlPoint_SuspendBehavior)
+  - [UPnPControlPoint.ResumeBehavior](./UPnPControlPoint_ResumeBehavior)
+  - [UPnPControlPoint.Component](./UPnPControlPoint_Component):
+    ControlPoint Components
   - [UPnPControlPoint.ComponentStatus](./UPnPControlPoint_ComponentStatus):
     Component Status
   - [UPnPDevice.Status](./UPnPDevice_Status):
