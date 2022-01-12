@@ -48,6 +48,32 @@ public init(url: URL, method: String?, fields: [KeyValuePair]?, delegate: httpCl
 public init(url: URL, method: String?, data: Data?, contentType: String?, fields: [KeyValuePair]?, delegate: httpClientHandler?) 
 ```
 
+## Properties
+
+### `USER_AGENT`
+
+user agent
+
+``` swift
+public static var USER_AGENT: String = "OS/\(OSVER) UPnP/1.1 SwiftUpnpTool/1.0"
+```
+
+### `userAgent`
+
+user agent
+
+``` swift
+public var userAgent: String? = nil
+```
+
+### `closeConn`
+
+Set request header field `Connection` to `close`
+
+``` swift
+public var closeConn: Bool = true
+```
+
 ## Methods
 
 ### `start()`
