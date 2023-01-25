@@ -46,6 +46,30 @@ public init(httpServerBindHostname: String? = nil, httpServerBindPort: Int = 0)
 
 ## Properties
 
+### `META_OS_NAME`
+
+``` swift
+public static var META_OS_NAME: String = "\(OS_NAME)"
+```
+
+### `META_UPNP_VER`
+
+``` swift
+public static var META_UPNP_VER: String = "UPnP/1.1"
+```
+
+### `META_APP_NAME`
+
+``` swift
+public static var META_APP_NAME: String = "SwiftUPnPServer/1.0"
+```
+
+### `OS_NAME`
+
+``` swift
+public static var OS_NAME: String 
+```
+
 ### `dumpBody`
 
 Dump http request body
