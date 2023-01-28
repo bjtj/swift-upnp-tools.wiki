@@ -25,7 +25,7 @@ public typealias monitoringHandler = ((UPnPServer, String?, Component, Component
 Action Request Handler
 
 ``` swift
-public typealias actionHandler = ((UPnPService, UPnPSoapRequest) throws -> OrderedProperties)
+public typealias actionHandler = ((UPnPService, UPnPSoapRequest) throws -> OrderedProperties?)
 ```
 
 ### `sendPropertyHandler`
@@ -272,21 +272,12 @@ Notify Byebye
 public class func notifyByebye(usn: UPnPUsn) 
 ```
 
-### `on(actionRequest:)`
-
-On Action Request
-
-``` swift
-public func on(actionRequest handler: actionHandler?) 
-```
-
 ### `onActionRequest(handler:)`
 
 On Action Request
 
 ``` swift
-@available(*, deprecated, renamed: "on(actionRequest:)")
-    public func onActionRequest(handler: actionHandler?) 
+public func onActionRequest(handler: actionHandler?) 
 ```
 
 ### `run()`

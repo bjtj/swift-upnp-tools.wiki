@@ -14,13 +14,7 @@ public enum Status
 case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
 ```
 
-### `idle`
-
-``` swift
-case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
-```
-
-### `subscribing`
+### `unsubscribed`
 
 ``` swift
 case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
@@ -32,13 +26,19 @@ case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
 case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
 ```
 
+### `subscribing`
+
+``` swift
+case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
+```
+
 ### `failed`
 
 ``` swift
 case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
 ```
 
-### `unsubscribed`
+### `idle`
 
 ``` swift
 case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
