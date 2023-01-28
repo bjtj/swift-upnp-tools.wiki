@@ -83,7 +83,7 @@ public var dumpBody: Bool
 http server hostname
 
 ``` swift
-public var hostname: String?
+public var hostname: String
 ```
 
 ### `port`
