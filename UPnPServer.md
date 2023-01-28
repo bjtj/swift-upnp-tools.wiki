@@ -36,6 +36,14 @@ Send Event Property Handler
 public typealias sendPropertyHandler = ((UPnPEventSubscription, Error?) -> Void)
 ```
 
+### `subscriptionHandler`
+
+Subscription Handler
+
+``` swift
+public typealias subscriptionHandler = ((UPnPEventSubscription) -> Void)
+```
+
 ## Initializers
 
 ### `init(httpServerBindHostname:httpServerBindPort:)`
@@ -330,6 +338,12 @@ On SSDP Header with address, SSDP Header
 
 ``` swift
 public func onSSDPHeader(_ address: (hostname: String, port: Int32)?, _ ssdpHeader: SSDPHeader?, _ error: Error?) -> [SSDPHeader]? 
+```
+
+### `on(eventSubscription:)`
+
+``` swift
+public func on(eventSubscription handler: subscriptionHandler?) 
 ```
 
 ### `setProperty(udn:serviceId:properties:completionHandler:)`
