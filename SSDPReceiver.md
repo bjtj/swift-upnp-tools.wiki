@@ -71,15 +71,7 @@ public func monitor(name: String?, handler: monitoringHandler?)
 add listener
 
 ``` swift
-public func listener(add listener: @escaping ssdpListener) -> Listener 
-```
-
-### `listener(remove:)`
-
-remove listener
-
-``` swift
-public func listener(remove listener: Listener) 
+public func listener(add listener: @escaping ssdpListener) -> Listener
 ```
 
 ### `run()`
