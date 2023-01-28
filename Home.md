@@ -46,6 +46,8 @@
     UPnP Server Implementation
   - [UPnPService](./UPnPService):
     UPnP Service (Model)
+  - [UPnPSoapErrorResponse](./UPnPSoapErrorResponse):
+    UPnP Soap Error Response
   - [UPnPSoapRequest](./UPnPSoapRequest):
     UPnP Soap Request
   - [UPnPSoapResponse](./UPnPSoapResponse):
@@ -68,6 +70,7 @@
     status
   - [UPnPActionArgumentDirection](./UPnPActionArgumentDirection):
     UPnP Action Argument Direction
+  - [UPnPActionError](./UPnPActionError)
   - [UPnPControlPoint.SuspendBehavior](./UPnPControlPoint_SuspendBehavior)
   - [UPnPControlPoint.ResumeBehavior](./UPnPControlPoint_ResumeBehavior)
   - [UPnPControlPoint.Component](./UPnPControlPoint_Component):
