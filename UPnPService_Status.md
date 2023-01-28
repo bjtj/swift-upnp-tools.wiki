@@ -14,13 +14,13 @@ public enum Status
 case idle, progress, failed, completed
 ```
 
-### `failed`
+### `idle`
 
 ``` swift
 case idle, progress, failed, completed
 ```
 
-### `idle`
+### `failed`
 
 ``` swift
 case idle, progress, failed, completed
