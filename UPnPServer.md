@@ -36,14 +36,6 @@ Send Event Property Handler
 public typealias sendPropertyHandler = ((UPnPEventSubscription, Error?) -> Void)
 ```
 
-### `subscriptionHandler`
-
-Subscription Handler
-
-``` swift
-public typealias subscriptionHandler = ((UPnPEventSubscription) -> Void)
-```
-
 ## Initializers
 
 ### `init(httpServerBindHostname:httpServerBindPort:)`
@@ -192,20 +184,20 @@ Activate device
 public func activate(device: UPnPDevice) 
 ```
 
-### `announceDeviceAlive(device:)`
+### `announceDeviceAlive(device:repeatCount:)`
 
 Announce device alive
 
 ``` swift
-public func announceDeviceAlive(device: UPnPDevice) 
+public func announceDeviceAlive(device: UPnPDevice, repeatCount: Int = 1) 
 ```
 
-### `announceDeviceAlive(device:location:)`
+### `announceDeviceAlive(device:location:repeatCount:)`
 
 Announce deivce alive
 
 ``` swift
-public class func announceDeviceAlive(device: UPnPDevice, location: String) 
+public class func announceDeviceAlive(device: UPnPDevice, location: String, repeatCount: Int = 1) 
 ```
 
 ### `notifyAlive(usn:location:)`
@@ -338,12 +330,6 @@ On SSDP Header with address, SSDP Header
 
 ``` swift
 public func onSSDPHeader(_ address: (hostname: String, port: Int32)?, _ ssdpHeader: SSDPHeader?, _ error: Error?) -> [SSDPHeader]? 
-```
-
-### `on(eventSubscription:)`
-
-``` swift
-public func on(eventSubscription handler: subscriptionHandler?) 
 ```
 
 ### `setProperty(udn:serviceId:properties:completionHandler:)`
