@@ -14,7 +14,7 @@ public enum Status
 case idle, progress, failed, completed
 ```
 
-### `completed`
+### `failed`
 
 ``` swift
 case idle, progress, failed, completed
@@ -26,7 +26,7 @@ case idle, progress, failed, completed
 case idle, progress, failed, completed
 ```
 
-### `failed`
+### `completed`
 
 ``` swift
 case idle, progress, failed, completed
