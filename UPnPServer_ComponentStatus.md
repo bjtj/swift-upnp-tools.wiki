@@ -8,13 +8,13 @@ public enum ComponentStatus
 
 ## Enumeration Cases
 
-### `stopped`
+### `started`
 
 ``` swift
 case started, stopped
 ```
 
-### `started`
+### `stopped`
 
 ``` swift
 case started, stopped
