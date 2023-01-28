@@ -14,13 +14,13 @@ public enum Status
 case unknown, recognized, building, incompleted, completed
 ```
 
-### `completed`
+### `building`
 
 ``` swift
 case unknown, recognized, building, incompleted, completed
 ```
 
-### `building`
+### `unknown`
 
 ``` swift
 case unknown, recognized, building, incompleted, completed
@@ -32,7 +32,7 @@ case unknown, recognized, building, incompleted, completed
 case unknown, recognized, building, incompleted, completed
 ```
 
-### `unknown`
+### `completed`
 
 ``` swift
 case unknown, recognized, building, incompleted, completed

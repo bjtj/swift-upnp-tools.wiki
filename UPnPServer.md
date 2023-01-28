@@ -184,20 +184,20 @@ Activate device
 public func activate(device: UPnPDevice) 
 ```
 
-### `announceDeviceAlive(device:)`
+### `announceDeviceAlive(device:repeatCount:)`
 
 Announce device alive
 
 ``` swift
-public func announceDeviceAlive(device: UPnPDevice) 
+public func announceDeviceAlive(device: UPnPDevice, repeatCount: Int = 1) 
 ```
 
-### `announceDeviceAlive(device:location:)`
+### `announceDeviceAlive(device:location:repeatCount:)`
 
 Announce deivce alive
 
 ``` swift
-public class func announceDeviceAlive(device: UPnPDevice, location: String) 
+public class func announceDeviceAlive(device: UPnPDevice, location: String, repeatCount: Int = 1) 
 ```
 
 ### `notifyAlive(usn:location:)`

@@ -108,6 +108,14 @@ Test if it is root device
 public var isRootDevice: Bool 
 ```
 
+### `allUsnList`
+
+Get All USN List
+
+``` swift
+public var allUsnList: [UPnPUsn]? 
+```
+
 ### `allServiceTypes`
 
 Get all service types
