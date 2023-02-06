@@ -8,13 +8,13 @@ public enum Status
 
 ## Enumeration Cases
 
-### `started`
+### `stopped`
 
 ``` swift
 case started, stopped
 ```
 
-### `stopped`
+### `started`
 
 ``` swift
 case started, stopped
