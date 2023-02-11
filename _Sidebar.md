@@ -45,6 +45,8 @@
   - [UPnPSoapResponse](./UPnPSoapResponse)
   - [UPnPSpecVersion](./UPnPSpecVersion)
   - [UPnPStateVariable](./UPnPStateVariable)
+  - [UPnPStateVariable.AllowedValueList](./UPnPStateVariable.AllowedValueList)
+  - [UPnPStateVariable.AllowedValueRange](./UPnPStateVariable.AllowedValueRange)
   - [UPnPTimeBasedModel](./UPnPTimeBasedModel)
   - [UPnPUsn](./UPnPUsn)
   - [XmlTag](./XmlTag)

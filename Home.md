@@ -56,6 +56,10 @@
     UPnP Spec Version
   - [UPnPStateVariable](./UPnPStateVariable):
     UPnP State Variable (Model)
+  - [UPnPStateVariable.AllowedValueRange](./UPnPStateVariable_AllowedValueRange):
+    Allowed Value Range
+  - [UPnPStateVariable.AllowedValueList](./UPnPStateVariable_AllowedValueList):
+    Allowed Value List
   - [UPnPUsn](./UPnPUsn):
     UPnP Usn
   - [KeyValuePair](./KeyValuePair):
