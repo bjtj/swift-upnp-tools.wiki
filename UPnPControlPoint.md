@@ -44,6 +44,45 @@ public init(httpServerBindHostname: String? = nil, httpServerBindPort: Int = 0, 
 
 ## Properties
 
+### `META_OS_NAME`
+
+meta os name
+
+``` swift
+public static var META_OS_NAME: String = "\(osname())"
+```
+
+  - e.g.) unix/5.2
+
+### `META_UPNP_VER`
+
+meta upnp version
+
+``` swift
+public static var META_UPNP_VER: String = "UPnP/1.1"
+```
+
+  - e.g.) UPnP/1.1
+
+### `META_APP_NAME`
+
+meta app name
+
+``` swift
+public static var META_APP_NAME: String = "SwiftUPnPControlpoint/1.0"
+```
+
+  - e.g.) SwiftUPnPControlpoint/1.0
+
+### `USER_AGENT`
+
+user agent
+e.g.) unix/5.2 UPnP/1.1 SwiftUPnPControlpoint/1.0
+
+``` swift
+public static var USER_AGENT: String 
+```
+
 ### `dumpBody`
 
 set dump body flag for http server

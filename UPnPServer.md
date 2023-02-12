@@ -56,26 +56,41 @@ public init(httpServerBindHostname: String? = nil, httpServerBindPort: Int = 0)
 
 ### `META_OS_NAME`
 
+meta os name
+
 ``` swift
-public static var META_OS_NAME: String = "\(OS_NAME)"
+public static var META_OS_NAME: String = "\(osname())"
 ```
 
+  - e.g.) unix/5.2
+
 ### `META_UPNP_VER`
+
+meta upnp version
 
 ``` swift
 public static var META_UPNP_VER: String = "UPnP/1.1"
 ```
 
+  - e.g.) UPnP/1.1
+
 ### `META_APP_NAME`
+
+meta app name
 
 ``` swift
 public static var META_APP_NAME: String = "SwiftUPnPServer/1.0"
 ```
 
-### `OS_NAME`
+  - e.g.) SwiftUPnPServer/1.0
+
+### `SERVER_NAME`
+
+server name
+e.g.) unix/5.2 UPnP/1.1 SwiftUPnPControlpoint/1.0
 
 ``` swift
-public static var OS_NAME: String 
+public static var SERVER_NAME: String 
 ```
 
 ### `dumpBody`
