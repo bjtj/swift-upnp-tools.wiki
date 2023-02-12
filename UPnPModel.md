@@ -14,8 +14,6 @@ public class UPnPModel : OrderedProperties
 
 ### `propertyXml`
 
-to xml
-
 ``` swift
 public var propertyXml: String 
 ```
