@@ -64,10 +64,10 @@ public typealias eventNotificationHandler = (UPnPEventSubscriber?, UPnPEventProp
 
 ## Initializers
 
-### `init?(udn:service:callbackUrls:timeout:userAgent:notificationHandler:)`
+### `init?(udn:service:callbackUrls:timeout:notificationHandler:)`
 
 ``` swift
-public init?(udn: String, service: UPnPService, callbackUrls: [URL], timeout: UInt64 = 1800, userAgent: String? = nil, notificationHandler: eventNotificationHandler? = nil) 
+public init?(udn: String, service: UPnPService, callbackUrls: [URL], timeout: UInt64 = 1800, notificationHandler: eventNotificationHandler? = nil) 
 ```
 
 ## Properties
@@ -126,12 +126,6 @@ SID (Subscription ID)
 
 ``` swift
 public var sid: String?
-```
-
-### `userAgent`
-
-``` swift
-public var userAgent: String? = nil
 ```
 
 ## Methods
