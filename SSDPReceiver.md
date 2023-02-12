@@ -32,12 +32,6 @@ public typealias ssdpHandler = (((hostname:String, port: Int32)?, SSDPHeader?, E
   - port: ssdp header
   - error: error
 
-### `ssdpListener`
-
-``` swift
-public typealias ssdpListener = (((hostname:String, port: Int32)?, SSDPHeader?, Error?) -> Void)
-```
-
 ## Initializers
 
 ### `init(handler:)`
@@ -64,22 +58,6 @@ set monitor
 
 ``` swift
 public func monitor(name: String?, handler: monitoringHandler?) 
-```
-
-### `listener(add:)`
-
-add listener
-
-``` swift
-public func listener(add listener: @escaping ssdpListener) -> Listener 
-```
-
-### `listener(remove:)`
-
-remove listener
-
-``` swift
-public func listener(remove listener: Listener) 
 ```
 
 ### `run()`

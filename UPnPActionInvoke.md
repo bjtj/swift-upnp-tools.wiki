@@ -22,10 +22,10 @@ public typealias invokeCompletionHandler = ((UPnPSoapResponse?, Error?) -> Void)
 
 ## Initializers
 
-### `init(url:soapRequest:userAgent:completionHandler:)`
+### `init(url:soapRequest:completionHandler:)`
 
 ``` swift
-public init(url: URL, soapRequest: UPnPSoapRequest, userAgent: String? = nil, completionHandler: (invokeCompletionHandler)?) 
+public init(url: URL, soapRequest: UPnPSoapRequest, completionHandler: (invokeCompletionHandler)?) 
 ```
 
 ## Properties
@@ -44,14 +44,6 @@ soap request
 
 ``` swift
 public var soapRequest: UPnPSoapRequest
-```
-
-### `userAgent`
-
-user agent
-
-``` swift
-public var userAgent: String? = nil
 ```
 
 ### `completionHandler`

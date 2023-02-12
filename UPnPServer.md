@@ -25,7 +25,7 @@ public typealias monitoringHandler = ((UPnPServer, String?, Component, Component
 Action Request Handler
 
 ``` swift
-public typealias actionHandler = ((UPnPService, UPnPSoapRequest) throws -> OrderedProperties)
+public typealias actionHandler = ((UPnPService, UPnPSoapRequest) throws -> OrderedProperties?)
 ```
 
 ### `sendPropertyHandler`
@@ -34,14 +34,6 @@ Send Event Property Handler
 
 ``` swift
 public typealias sendPropertyHandler = ((UPnPEventSubscription, Error?) -> Void)
-```
-
-### `subscriptionHandler`
-
-Subscription Handler
-
-``` swift
-public typealias subscriptionHandler = ((UPnPEventSubscription) -> Void)
 ```
 
 ## Initializers
@@ -53,45 +45,6 @@ public init(httpServerBindHostname: String? = nil, httpServerBindPort: Int = 0)
 ```
 
 ## Properties
-
-### `META_OS_NAME`
-
-meta os name
-
-``` swift
-public static var META_OS_NAME: String = "\(osname())"
-```
-
-  - e.g.) unix/5.2
-
-### `META_UPNP_VER`
-
-meta upnp version
-
-``` swift
-public static var META_UPNP_VER: String = "UPnP/1.1"
-```
-
-  - e.g.) UPnP/1.1
-
-### `META_APP_NAME`
-
-meta app name
-
-``` swift
-public static var META_APP_NAME: String = "SwiftUPnPServer/1.0"
-```
-
-  - e.g.) SwiftUPnPServer/1.0
-
-### `SERVER_NAME`
-
-server name
-e.g.) unix/5.2 UPnP/1.1 SwiftUPnPControlpoint/1.0
-
-``` swift
-public static var SERVER_NAME: String 
-```
 
 ### `dumpBody`
 
@@ -106,7 +59,7 @@ public var dumpBody: Bool
 http server hostname
 
 ``` swift
-public var hostname: String
+public var hostname: String?
 ```
 
 ### `port`
@@ -295,21 +248,12 @@ Notify Byebye
 public class func notifyByebye(usn: UPnPUsn) 
 ```
 
-### `on(actionRequest:)`
-
-On Action Request
-
-``` swift
-public func on(actionRequest handler: actionHandler?) 
-```
-
 ### `onActionRequest(handler:)`
 
 On Action Request
 
 ``` swift
-@available(*, deprecated, renamed: "on(actionRequest:)")
-    public func onActionRequest(handler: actionHandler?) 
+public func onActionRequest(handler: actionHandler?) 
 ```
 
 ### `run()`
@@ -362,12 +306,6 @@ On SSDP Header with address, SSDP Header
 
 ``` swift
 public func onSSDPHeader(_ address: (hostname: String, port: Int32)?, _ ssdpHeader: SSDPHeader?, _ error: Error?) -> [SSDPHeader]? 
-```
-
-### `on(eventSubscription:)`
-
-``` swift
-public func on(eventSubscription handler: subscriptionHandler?) 
 ```
 
 ### `setProperty(udn:serviceId:properties:completionHandler:)`
