@@ -26,12 +26,12 @@ public static var MCAST_PORT = 1900
 
 ## Methods
 
-### `sendMsearch(st:mx:bufferSize:handler:)`
+### `sendMsearch(st:mx:userAgent:bufferSize:handler:)`
 
 Send m-search
 
 ``` swift
-public static func sendMsearch(st: String, mx: Int, bufferSize: Int = 4096, handler: (SSDPReceiver.ssdpHandler)? = nil) 
+public static func sendMsearch(st: String, mx: Int, userAgent: String? = nil, bufferSize: Int = 4096, handler: (SSDPReceiver.ssdpHandler)? = nil) 
 ```
 
 #### Parameters

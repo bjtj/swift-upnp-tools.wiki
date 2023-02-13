@@ -26,10 +26,10 @@ public typealias completionHandler = (UPnPDevice?, UPnPService?, UPnPScpd?, Erro
 
 ## Initializers
 
-### `init(device:service:completionHandler:)`
+### `init(device:service:userAgent:completionHandler:)`
 
 ``` swift
-public init(device: UPnPDevice, service: UPnPService, completionHandler: (completionHandler)?) 
+public init(device: UPnPDevice, service: UPnPService, userAgent: String? = nil, completionHandler: (completionHandler)?) 
 ```
 
 ## Properties
@@ -56,6 +56,14 @@ Scpd Handler
 
 ``` swift
 public var completionHandler: completionHandler?
+```
+
+### `userAgent`
+
+user agent
+
+``` swift
+public var userAgent: String? = nil
 ```
 
 ## Methods

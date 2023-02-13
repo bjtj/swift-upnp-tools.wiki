@@ -8,10 +8,10 @@ public class UPnPDeviceBuilder
 
 ## Initializers
 
-### `init(delegate:scpdCompletionHandler:)`
+### `init(delegate:userAgent:scpdCompletionHandler:)`
 
 ``` swift
-public init(delegate: UPnPDeviceBuilderDelegate?, scpdCompletionHandler: (UPnPScpdBuilder.completionHandler)?) 
+public init(delegate: UPnPDeviceBuilderDelegate?, userAgent: String? = nil, scpdCompletionHandler: (UPnPScpdBuilder.completionHandler)?) 
 ```
 
 ## Properties
@@ -30,6 +30,14 @@ scpd handler
 
 ``` swift
 public var scpdCompletionHandler: (UPnPScpdBuilder.completionHandler)?
+```
+
+### `userAgent`
+
+user agent
+
+``` swift
+public var userAgent: String?
 ```
 
 ## Methods
