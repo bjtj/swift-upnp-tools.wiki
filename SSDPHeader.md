@@ -68,6 +68,14 @@ test if it is notify byebye
 public var isNotifyByeBye: Bool 
 ```
 
+### `nt`
+
+NT
+
+``` swift
+public var nt: String? 
+```
+
 ### `nts`
 
 NTS (Notify Types)

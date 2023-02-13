@@ -8,25 +8,25 @@ public enum Status
 
 ## Enumeration Cases
 
-### `failed`
-
-``` swift
-case idle, progress, failed, completed
-```
-
 ### `progress`
 
 ``` swift
 case idle, progress, failed, completed
 ```
 
-### `completed`
+### `idle`
 
 ``` swift
 case idle, progress, failed, completed
 ```
 
-### `idle`
+### `failed`
+
+``` swift
+case idle, progress, failed, completed
+```
+
+### `completed`
 
 ``` swift
 case idle, progress, failed, completed
