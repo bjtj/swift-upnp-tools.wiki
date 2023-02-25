@@ -52,7 +52,17 @@ UPnP Service
 public var service: UPnPService?
 ```
 
+### `seq`
+
+SEQ
+
+``` swift
+public var seq: UInt32 = 0
+```
+
 ### `callbackUrlsString`
+
+Callback Urls field value
 
 ``` swift
 public var callbackUrlsString: String 
@@ -60,13 +70,33 @@ public var callbackUrlsString: String
 
 ### `timeoutString`
 
+Timeout field value
+
 ``` swift
 public var timeoutString: String 
 ```
 
+### `seqString`
+
+Seq field value
+
+``` swift
+public var seqString: String 
+```
+
 ## Methods
 
+### `incSeq()`
+
+Increase Sequence by 1
+
+``` swift
+public func incSeq() 
+```
+
 ### `make(udn:service:callbackUrls:)`
+
+Make UPNP Event Subscription
 
 ``` swift
 public static func make(udn: String, service: UPnPService, callbackUrls: [URL]) -> UPnPEventSubscription 

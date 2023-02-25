@@ -290,7 +290,7 @@ public func startHttpServer(readyHandler: ((HttpServer, Error?) -> Void)? = nil)
 
 ### `onHeaderCompleted(header:request:response:)`
 
-when http request header completed
+(HTTP Server) HTTP request header completed
 
 ``` swift
 public func onHeaderCompleted(header: HttpHeader, request: HttpRequest, response: HttpResponse) throws 
@@ -298,11 +298,13 @@ public func onHeaderCompleted(header: HttpHeader, request: HttpRequest, response
 
 ### `onBodyCompleted(body:request:response:)`
 
-when http request body completed
+(HTTP Server) HTTP request body completed
 
 ``` swift
 public func onBodyCompleted(body: Data?, request: HttpRequest, response: HttpResponse) throws 
 ```
+
+  - Event Properties
 
 ### `startSsdpReceiver()`
 

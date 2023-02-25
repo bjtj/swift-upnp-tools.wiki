@@ -134,6 +134,14 @@ public var sid: String?
 public var userAgent: String? = nil
 ```
 
+### `seq`
+
+last seq
+
+``` swift
+public var seq: UInt32 = 0
+```
+
 ## Methods
 
 ### `subscribe(completionHandler:)`

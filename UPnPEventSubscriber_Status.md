@@ -20,12 +20,6 @@ case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
 case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
 ```
 
-### `failed`
-
-``` swift
-case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
-```
-
 ### `unsubscribing`
 
 ``` swift
@@ -39,6 +33,12 @@ case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
 ```
 
 ### `unsubscribed`
+
+``` swift
+case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
+```
+
+### `failed`
 
 ``` swift
 case idle, subscribing, subscribed, unsubscribing, unsubscribed, failed
